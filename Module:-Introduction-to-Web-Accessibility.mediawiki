@@ -1,5 +1,24 @@
+== Introduction ==
+
+this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
+
 == Calendar ==
-@@
+These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
+
+=== July - August 2019 ===
+
+* Unit 5 complete draft review:
+** Survey opens Monday July 22nd.
+** Survey closes Tuesday July 30th.
+** Discussion results on Friday August 2nd.
+* Units 1 and 2, thorough review:
+** Survey opens Wednesday July 31st.
+** Survey closes August 11th.
+** Discussion results on Friday 23rd.
+* Units 3 and 4 first review
+** Survey opens Wednesday August 14th.
+** Survey closes Tuesday August 26th.
+** Discussion results Friday August 30th.
 
 == History of changes since June 25th (b433)==
 
@@ -9,7 +28,7 @@
 * The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentences so it's been shortened.
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
 * Double brackets around resources have been removed. '''This affects all units'''
-* Prerequisites has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
+* "Prerequisites" has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
 * Actual competences for instructors have been modified, adding some [Medium] knowledge with special preparation requirements.
 * Ideas for assessment have been reinforced with the idea that people with disabilities can use technology when it is accessible (first bullet). In second bullet, "understand" has been replaced by "explain" to avoid ambiguity.
 
