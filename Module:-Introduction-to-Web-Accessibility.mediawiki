@@ -28,15 +28,15 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 * The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentence so it's been shortened.
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
 * Double brackets around resources have been removed. '''This affects all units'''
-* "Prerequisites" has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
+* "Prerequisites" has been replaced with "Competences" according to [https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156] resource and to some inputs received. '''This affects all units'''.
 * Actual competences for instructors have been modified, adding some [Medium] knowledge with special preparation requirements.
-* Ideas for assessment have been reinforced with the idea that people with disabilities can use technology when it is accessible (first bullet). In second bullet, "understand" has been replaced by "explain" to avoid ambiguity.
+* Ideas for assessment have been reinforced with the idea that people with disabilities can use technology when it is accessible (first bullet). In second bullet, "understand" has been replaced by "explain" to avoid ambiguity of the verbs used.
 
 ==== Topic: Stories of People with Disabilities ====
 
 * the introductory paragraph has been reworded for clarity and readability purposes.
-* Teaching Ideas have been reworded rasing awareness that first experience with AT and adaptive strategies might come after advise from experts have been followed.
-* The Tip now includes an explicit reference to a resource for further information on how to portray people with disabilities. References to the medical approach have been eliminated.
+* Teaching Ideas have been reworded raising awareness that first experience with AT and adaptive strategies for students might come after following advise from experts.
+* The Tip now includes an explicit reference to a resource for further information on how to portray people with disabilities. References to the medical approach have been removed.
 * Spelling and punctuation mistakes have been amended in "Homework Ideas" second and third bullets.
 
 ==== Topic: Scope of Web Accessibility ====
@@ -50,12 +50,15 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
 * Prerequisites has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
 * Actual competences for instructors have been modified, adding some [Medium] knowledge with special preparation requirements.
-* Ideas for Assessment have been reinforced. Some new additions.
+* Ideas for Assessment have been reinforced with some new additions.
+
 ==== Topic: Diverse Abilities, Tools, and Strategies ====
+
 * The introductory paragraph has been reworded and some sentences have been shortened.
 * Teaching Idea, first bullet, has been rewording mentioning specifically assistive tools and/or adaptive strategies. Previous iteration seemed vague for some.
 * Second bullet for Teaching Ideas now includes an explicit reference to a resource for further information on how to portray people with disabilities. References to the medical approach have been eliminated.
-* Two new Hoemwork Ideas have been added based on suggestions.
+* Two new Homework Ideas have been added based on suggestions.
+
 ==== Topic: Components of Web Accessibility ====
 
 * The introductory paragraph has been reworded and some sentences have been shortened.
