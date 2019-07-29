@@ -25,7 +25,7 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 === Unit 1 ===
 
 * "Accessibility" in the title has been capitalized.
-* The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentences so it's been shortened.
+* The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentence so it's been shortened.
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
 * Double brackets around resources have been removed. '''This affects all units'''
 * "Prerequisites" has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
@@ -34,18 +34,19 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 
 ==== Topic: Stories of People with Disabilities ====
 
-* the introductory paragraph has bene reworded for clarity  and readability purposes.
+* the introductory paragraph has been reworded for clarity and readability purposes.
 * Teaching Ideas have been reworded rasing awareness that first experience with AT and adaptive strategies might come after advise from experts have been followed.
 * The Tip now includes an explicit reference to a resource for further information on how to portray people with disabilities. References to the medical approach have been eliminated.
 * Spelling and punctuation mistakes have been amended in "Homework Ideas" second and third bullets.
 
 ==== Topic: Scope of Web Accessibility ====
 
-* The intorductory paragraph, learning outcomes and teaching ideas have bene reworded for this topic. Sentences have been shortened.
+* The introductory paragraph, learning outcomes and teaching ideas have been reworded for this topic. Sentences have been shortened.
 * New Homework Idea has been added (second bullet).
+
 === Unit 2 ===
 
-* The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentences so it's been shortened.
+* The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentence so it's been shortened.
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
 * Prerequisites has been replaced with "Competences" according to https://www.cedefop.europa.eu/en/publications-and-resources/publications/4156 resource and to some inputs received. '''This affects all units'''.
 * Actual competences for instructors have been modified, adding some [Medium] knowledge with special preparation requirements.
