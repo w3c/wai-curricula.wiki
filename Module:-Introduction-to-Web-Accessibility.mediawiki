@@ -2,34 +2,16 @@
 
 this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
 
-== Calendar ==
-These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
-
-=== July - August 2019 ===
-
-* Unit 5 complete draft review:
-** Survey opens Monday July 22nd.
-** Survey closes Tuesday July 30th.
-** Discussion results on Friday August 2nd.
-* Units 1 and 2, thorough review:
-** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] is now open.
-** Survey closes August 13th.
-** Discussion results on Friday 16th.
-* Units 3 and 4 first review
-** Survey opens <del>Wednesday August 14th</del>.
-** Survey closes <del>Tuesday August 26th</del>.
-** Discussion results <del>Friday August 30th</del>.
-
-== History of changes since thorough review
+== History of changes since thorough review ==
 
 === Units 1 and 2 ===
 
-* The 'objective's have been changed to"aims", as suggested by "A learning outcomes book" by D Kennedy. Now they are bulleted as well.
+* "objectives" have been changed to "aims", as suggested by "A learning outcomes book" by D Kennedy. Now they are bulleted as well.
 * Assistive technologies has been adopted instead of assistive tools.
 * The word in use to define course-takers is now "students".
-* * Added the sentence "The following is a list of skills required for this unit" to clarify what competencies are about.
+* Added the sentence "The following is a list of skills required for this unit" to clarify what competencies are about.
 * More instructor levels have been added under the competencies section.
-* The expand an collapse sections have been shortened due to an issue with JAWS.
+* The expand an collapse sections have been shortened due to an issue with JAWS. Now they only include the heading and the rest of the introductory paragraph remains invisible.
 * The 'Ideas for assessment" have been reworded and are now bulleted as well.
 * The "Ideas for Assessment" in units 2 have been change completely.
 * Minor edits to the "Teaching Resources" section, especially in the explanations of each.
@@ -96,3 +78,23 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 * Teaching Ideas have been reworded.
 * Fixed typo in Homework Ideas (first bullet).
 * Three new Homework Ideas have been added based on suggestions.
+
+
+== Calendar ==
+These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
+
+=== July - August 2019 ===
+
+* Unit 5 complete draft review:
+** Survey opens Monday July 22nd.
+** Survey closes Tuesday July 30th.
+** Discussion results on Friday August 2nd.
+* Units 1 and 2, thorough review:
+** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] is now open.
+** Survey closes August 13th.
+** Discussion results on Friday 16th.
+* Units 3 and 4 first review
+** Survey opens <del>Wednesday August 14th</del>.
+** Survey closes <del>Tuesday August 26th</del>.
+** Discussion results <del>Friday August 30th</del>.
+
