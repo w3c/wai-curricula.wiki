@@ -20,10 +20,41 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 ** Survey closes <del>Tuesday August 26th</del>.
 ** Discussion results <del>Friday August 30th</del>.
 
-== History of changes since June 25th (b433)==
+== History of changes since thorough review
 
-=== Unit 1 ===
+=== Units 1 and 2 ===
 
+* The 'objective's have been changed to"aims", as suggested by "A learning outcomes book" by D Kennedy. Now they are bulleted as well.
+* Assistive technologies has been adopted instead of assistive tools.
+* The word in use to define course-takers is now "students".
+* * Added the sentence "The following is a list of skills required for this unit" to clarify what competencies are about.
+* More instructor levels have been added under the competencies section.
+* The expand an collapse sections have been shortened due to an issue with JAWS.
+* The 'Ideas for assessment" have been reworded and are now bulleted as well.
+* The "Ideas for Assessment" in units 2 have been change completely.
+* Minor edits to the "Teaching Resources" section, especially in the explanations of each.
+
+==== Topic: Stories of People with Disabilities ====
+
+* New teaching ideas have been added (first bullet). Some of them have been reworded, and a new resource has been added: [Interacting with People with Disabilities](http://www.uiaccess.com/accessucd/interact.html)
+
+==== Topic: Scope of Web Accessibility ====
+
+* Teaching Ideas have been reworded.
+* The following paragraph has been removed:
+  > -Tip: This topic sets the tone for future topics on the components of web accessibility, its business case, the applicable standards, and some planning and managing strategies. To prepare students for this further knowledge, emphasize that accessibility focuses primarily on the usability for people with disabilities and describe how accessibility characteristics benefit all users, e.g., mobile device users or users not fluent in the language.
+
+==== Topic: Diverse Abilities, Tools, and Barriers ====
+
+* Teaching and Homework Ideas have been reworded.
+
+==== Topic: Components of Web Accessibility ====
+
+* Teaching and Homework Ideas have been reworded.
+
+
+
+--------------
 * "Accessibility" in the title has been capitalized.
 * The introductory paragraph for the whole unit has been reworded: Some of you noticed it was a long sentence so it's been shortened.
 * Learning outcomes have been updated to use more active verbs. The phrase "Learners should be able to" has been added before the actual list. '''These changes affect both the unit and topic levels'''.
