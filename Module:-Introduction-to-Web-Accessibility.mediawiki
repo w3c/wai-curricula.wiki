@@ -90,11 +90,11 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 ** Survey closes Tuesday July 30th.
 ** Discussion results on Friday August 2nd.
 * Units 1 and 2, thorough review:
-** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] is now open.
+** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] opens July 30th.
 ** Survey closes August 13th.
 ** Discussion results on Friday 16th.
-* Units 3 and 4 first review
-** Survey opens <del>Wednesday August 14th</del>.
-** Survey closes <del>Tuesday August 26th</del>.
-** Discussion results <del>Friday August 30th</del>.
+* Unit 4 draft review
+** Survey opens Wednesday August 21st.
+** Survey closes Wednesday August 28th.
+** Discussion results Friday August 30th.
 
