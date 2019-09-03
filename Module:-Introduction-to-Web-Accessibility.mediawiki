@@ -2,6 +2,37 @@
 
 this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
 
+== Calendar ==
+These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
+
+=== September 2019 ===
+
+* Unit 5; reviewing title and general scope/structure.
+* Proposing a new title: "Applying and managing Accessibility" changed to "Getting Started with Accessibility"
+* Unit 3, first draft review.
+** Survey opens Wednesday September 4th 
+** Survey closes Wednesday September 11th 
+** Comments discussed Friday September 13th
+* Unit 4, thorough review
+** Survey opens Wednesday September 11th
+** Survey closes Wednesday September 18th
+** Comments discussed Friday September 20th
+
+=== July - August 2019 ===
+
+* Unit 5 complete draft review:
+** Survey opens Monday July 22nd.
+** Survey closes Tuesday July 30th.
+** Discussion results on Friday August 2nd.
+* Units 1 and 2, thorough review:
+** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] opens July 30th.
+** Survey closes August 13th.
+** Discussion results on Friday 16th.
+* Unit 4 draft review
+** Survey opens Wednesday August 21st.
+** Survey closes Wednesday August 28th.
+** Discussion results Friday August 30th.
+
 == History of changes since thorough review ==
 
 === Units 1 and 2 ===
@@ -79,22 +110,4 @@ this page has the objective of collecting tentative dates for discussion of the 
 * Fixed typo in Homework Ideas (first bullet).
 * Three new Homework Ideas have been added based on suggestions.
 
-
-== Calendar ==
-These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
-
-=== July - August 2019 ===
-
-* Unit 5 complete draft review:
-** Survey opens Monday July 22nd.
-** Survey closes Tuesday July 30th.
-** Discussion results on Friday August 2nd.
-* Units 1 and 2, thorough review:
-** [https://www.w3.org/2002/09/wbs/35532/unit12cr/ Survey] opens July 30th.
-** Survey closes August 13th.
-** Discussion results on Friday 16th.
-* Unit 4 draft review
-** Survey opens Wednesday August 21st.
-** Survey closes Wednesday August 28th.
-** Discussion results Friday August 30th.
 
