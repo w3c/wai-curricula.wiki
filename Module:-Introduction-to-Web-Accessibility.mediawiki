@@ -8,7 +8,7 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 === September 2019 ===
 
 * Unit 5; reviewing title and general scope/structure.
-* Proposing a new title: "Applying and managing Accessibility" changed to "Getting Started with Accessibility"
+** Friday September 6th. Proposing a new title: "Applying and managing Accessibility" changed to "Getting Started with Accessibility"
 * Unit 3, first draft review.
 ** Survey opens Wednesday September 4th 
 ** Survey closes Wednesday September 11th 
