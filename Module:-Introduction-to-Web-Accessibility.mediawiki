@@ -33,7 +33,7 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 
 == History of changes since thorough review ==
 
-=== Unit 1 ===
+=== Unit 1 (September changes) ===
 
 * Introduction has been reworded. "Courses based on this unit:"
 * Competencies section has been shortened and individual competencies have been split for clarity.
