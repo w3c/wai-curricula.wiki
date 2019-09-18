@@ -3,6 +3,7 @@
 this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
 
 == Calendar ==
+
 These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
 
 === September 2019 ===
@@ -10,13 +11,10 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 * Unit 5; reviewing title and general scope/structure.
 ** Friday September 6th. Proposing a new title: "Applying and managing Accessibility" changed to "Getting Started with Accessibility"
 * Unit 3, first draft review.
-** Survey opens Wednesday September 4th 
-** Survey closes Wednesday September 11th 
-** Comments discussed Friday September 13th
-* Unit 4, thorough review
-** Survey opens Wednesday September 11th
-** Survey closes Wednesday September 18th
+** Survey opens Wednesday September 11th 
+** Survey closes Wednesday September 18th 
 ** Comments discussed Friday September 20th
+* Unit 4, thorough review
 
 === July - August 2019 ===
 
@@ -34,6 +32,16 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 ** Discussion results Friday August 30th.
 
 == History of changes since thorough review ==
+
+=== Unit 1 ===
+
+* Introduction has been reworded. "Courses based on this unit:"
+* Competencies section has been shortened and individual competencies have been split for clarity.
+* Short sentences have been added under the "Teaching Ideas", "Ideas for Assessment" and "Teaching Resources" titles to explain their purpose.
+* The sentence under "Topics to teach" has been shortened.
+* Minor wording changes in the "Teaching Ideas" section.
+* The section "Homework Ideas" under the topics has been changed to "Ideas for Assessment".
+* Content under "Ideas for Assessment" has been changed. It tries now to describe the type of activity students are expected to carry out and to guide instructors to determine the assessment criteria.
 
 === Units 1 and 2 ===
 
