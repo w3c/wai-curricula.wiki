@@ -1,6 +1,6 @@
 == Introduction ==
 
-this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
+this page has the objective of collecting tentative dates for discussion of the [https://w3c.github.io/wai-curricula/curricula/introduction-to-web-accessibility/ Introduction to Web Accessibility] module. It will also serve to list all the major changes incorporated to the resource, so that those not familiar with GitHub or those who want a simpler layout can have all the necessary information.
 
 == Calendar ==
 
