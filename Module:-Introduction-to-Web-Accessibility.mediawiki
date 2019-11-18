@@ -2,8 +2,21 @@
 
 this page shows all changes made to [https://www.w3.org//WAI/curricula/introduction-to-web-accessibility/ Introduction to Web Accessibility] module of the [https://www.w3.org/WAI/curricula/ WAI Curricula]. 
 
-== History of changes since thorough review ==
+== History of changes since monkey review ==
 
+* We now use "Modules" where we used "Units as agreed in [https://www.w3.org/2019/11/15-eo-minutes.html 15th November 2019 teleconference]
+* In Module 2, People and Digital Technology, expanded an idea to assess knowledge to reflect how people with disabilities are up-to-date with technology.
+<blockquote> -* Interview &mdash; Students contact a person with a disability and interview them about what accessibility features and barriers they encounter when trying to access digital content or applications. Assess students' capacity to identify such features and barriers and link them to the knowledge they acquired.
++* Interview &mdash; Students contact a person with a disability and interview them about what accessibility features and barriers they encounter when trying to access digital content or applications, as well as how up-to-date they are with technology. Assess students' capacity to identify such features and barriers and link them to the knowledge they acquired.</blockquote>
+* Added reference to accessibility platforms and APIs in teaching idea 
+<blockquote> -* Introduce potential options to improve accessibility in different situations. Guide students to reflect on the implications of using a more accessible browser, exploring plug-ins for tools, and requiring accessibility during procurement.
++* Introduce potential options to improve accessibility in different situations. Guide students to reflect on the implications of using a more accessible browser, exploring accessibility platforms and APIs, and requiring accessibility during procurement.</blockquote>
+* Added reference to increased search traffic in teaching idea.
+<blockquote> -* Introduce case studies of organizations who have adopted accessibility. Explain the resulting benefits, such as improved brand reputation.
++* Introduce case studies of organizations who have adopted accessibility. Explain the resulting benefits, such as improved brand reputation or increased search traffic.</blockquote>
+* Made "sustain" more prominent in the introduction.
+<blockquote> -* Introduce different strategies on how to plan, apply, and manage accessibility.
++* Introduce different strategies on how to plan, apply, manage, and sustain accessibility.</blockquote>
 * [Internal]: Links to WAI resources have been updated to ease translation. Now they are expressed in relative paths.
 
 
