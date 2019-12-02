@@ -2,6 +2,65 @@
 
 This page shows all changes made to [https://www.w3.org//WAI/curricula/introduction-to-web-accessibility/ Introduction to Web Accessibility] module of the [https://www.w3.org/WAI/curricula/ WAI Curricula]. 
 
+== List of Changes during Approval to Publish Survey ==
+
+=== Overall ===
+
+* "Fellows" changed to "peers" -- minor wording suggestion. An example is in module 1, topic 2, ideas to assess knowledge<br>"Debate &mdash; From a given set of accessibility features in buildings, transportation, education, or healthcare, students draw analogies to web accessibility and share with their peers. Assess students' capacity to recognize how some features help make digital products accessible."
+* Interdependencies" changed to "links" as in learning outcomes of module 2:<br>"Study the links between components of web accessibility (web browsers, authoring tools, web designers and developers, accessibility platforms, and operating systems)."
+* Removed "acquaintances"
+* Removed specific figures for report-type activities, as requested in [https://github.com/w3c/wai-curricula/issues/147 #147]
+* Changed "Content technologies" to "web technologies".
+* Changed "ageing individuals" to "older adults".
+
+=== Specifics ===
+
+* Module 1
+** In Ideas to Assess Knowledge in topic  2:
+*** "Short Answer Questions &mdash; Students describe in their own words terms such as web accessibility, usability, and inclusion. Assess students' capacity to recite the aforementioned terms.<br>has been changed to<br>Short Answer Questions &mdash; Students describe in their own words terms such as web accessibility, usability, and inclusion. Assess students' capacity to describe these terms clearly and succinctly."<br>To clarify meaning.
+*** "Presentation &mdash; Students describe some features and barriers that people with disabilities encounter when using technology. Assess students' capacity to identify instances of the aforementioned features and barriers."<br>Has been changed to<br>"Presentation &mdash; Students describe some features and barriers that people with disabilities encounter when using technology. Assess students' capacity to identify instances and describe the impact that they have on people with disabilities."<br>To clarify meaning.
+* Module 2:
+** Topic 1 Teaching Ideas:
+*** Changed "eyeglasses" to "glasses" in:<br>Present some assistive technologies and adaptive strategies, such as captions, text customization (e.g., font size, color, or spacing), specialized keyboards, audio descriptions, screen readers, and screen magnifiers. Mention things like glasses as a type of assistive technology.
+*** Removed "to avoid misuse" in:<br>"Demonstrate the use of assistive technology by experienced users. Note that some tools are not easy for novices. Ask users to show examples of accessible content first, then inaccessible content."
+*** "Portraying" has been changed to "showing" in:<br>"**Important**: Avoid showing disabilities as being limiting, uncomfortable, or heroic. For information on avoiding clichés and myths, see Interacting with People with Disabilities."
+** Ideas to Assess Knowledge:
+*** Added "to recognize accessibility features" for clarity in:<br>"• Practice — Students go to three different types of websites (e.g., shopping site, banking site, or entertainment site) and identify accessibility features from those they learned about. Assess students’ capacity to recognize accessibility features."
+*** Clarifying idea<br>"• Interview — Students contact a person with a disability and interview ↓them about ↓ ↕them. Explore ↕ what accessibility features and barriers they encounter when trying to access digital content or applications, as well as how up-to-date they are with technology."
+** Module's Ideas to Assess Knowledge"
+*** "Use patterns" changed to "patterns of use" in:<br>"Assess students’ capacity to identify some patterns of use and relate them to different user groups, regardless of disability."
+* Module 3:
+** Changed "foundations" to "more information"<br>"For more information on these aspects, refer to The Business Case for Digital Accessibility".
+** Learning Outcomes at a topic level have been restructured like the ones at a module level, for consistency.
+** Teaching Ideas:
+*** Adjusted scope of teaching ideas as requested in [https://github.com/w3c/wai-curricula/issues/153 #153]<br>"• Compare the cost and effectiveness of integrating accessibility requirements into a project from the start versus integrating accessibility later. Discuss the need to integrate accessibility requirements and standards into procurement as well as development processes."
+*** Removed "If possible" from the beginning of teaching idea:<br>"Provide some examples of legal incidences with organizations in your region. If it is not possible, you can use examples from The Business Case for Digital Accessibility (Minimize Legal Risk) ."
+*** Small  tweaks to teaching idea:<br>• Refer to specific legal cases related to accessibility and present their settlements or outcomes. Find cases that were both upheld as well as dismissed to determine the reasons for the outcome and explore why the case was brought."
+** Ideas to Assess Knowledge:
+*** Clarifying idea to assess knowledge:<br>"• Portfolio — Students research how an organization could benefit from improving accessibility. Assess students’ capacity to outline business opportunities gained from taking this approach."
+*** Adjusting scope of an idea to assess knowledge about Article 9 of CRPD:<br>"• Reflective Journal — Students study article 9 of the Convention on the Rights of Persons with Disabilities (CRPD) and share their understanding of the core concepts of it. Assess students’ understanding of the core concepts of article 9."
+*** Clarifying idea to assess knowledge:<br>"Assess students’ understanding of implications of legal requirements depending on business sector, size, and nature of organizations."
+** Remove "given" from an idea to assess knowledge at a module level:<br>"• Open Book Exam — Students answer questions about the scope and applicability of specific policies from Web Accessibility Laws & Policies."
+* Module 4:
+** First topic:
+*** More context and definitions added to the introduction of the first topic:<br>"Introduce the web accessibility concepts Perceivable, Operable, Understandable, and Robust (POUR). For an explanation of these concepts, see Understanding the Four Principles of Accessibility. For an introduction to some web accessibility requirements belonging to each principle, refer to Accessibility Principles."
+*** Changed "examples" to "requirements" in learning outcomes:<br>"• List requirements of each of the principles."
+*** Clarifying teaching idea:<br>• Introduce how different design and development roles have responsibility for different parts of each principle."
+** Topic 2:
+*** Removed:<br>"Go through the milestones in WAI’s standards development. Refer to How WAI Develops Accessibility Standards through the W3C Process ."<br>From the introduction of the topic.
+*** Changed "relate" to "are related" in learning outcomes"<br>"• Explain how these standards, web technologies, and accessibility components are related."
+*** Changed "harmonization of standards" to "consistent standards" in learning outcome:<br>"• Explain the role that consistent standards play in increasing the accessibility of the Web for people with disabilities."
+*** Inserted "why" in:<br>"• Describe how and why the public approach of standards development involves people with disabilities, industry, public bodies, and other individuals."
+*** Teaching Idea clarified in:<br>"• Explain that WAI develops these standards following the W3C process, with involvement of people with disabilities, industry, public, and research bodies, and individual experts. Refer to How WAI Develops Accessibility Standards through the W3C Process: Milestones and Opportunities to Contribute page, Community Collaboration Section."
+*** Changed "applicable" to "relevant" in teaching idea:<br>"Discuss with students the specific role of each of the standards mentioned and compare them with other relevant technical guidelines (if any)."
+* Module 5:
+** Topic 1:
+*** Changed introduction to clarify scope:<br>Introduce different approaches for integrating accessibility throughout the design and development process. Refer to Planning and Managing Web Accessibility. Emphasize that it is crucial to have management support to succeed in long-term accessibility implementations."
+
+
+
+
+
 == History of changes since monkey review ==
 
 * We now use "Modules" where we used "Units" as agreed in [https://www.w3.org/2019/11/15-eo-minutes.html 15th November 2019 teleconference]
