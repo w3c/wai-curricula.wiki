@@ -158,11 +158,24 @@ This page shows all changes made to [https://www.w3.org//WAI/curricula/introduct
 * Fixed typo in Homework Ideas (first bullet).
 * Three new Homework Ideas have been added based on suggestions.
 
-== Calendar ==
+== Schedule ==
 
-These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula Introductory module.
+These are tentative dates for discussion and surveys in EOWG for the WAI-Curricula .
 
-=== September 2019 ===
+=== Developing Supporting Materials ===
+
+* [https://www.w3.org/WAI/EO/wiki/WAI_Curricula/Supporting_Materials/ Requirements Analysis for Supporting Materials]
+** [https://www.w3.org/2002/09/wbs/35532/spra/ Survey] to colelct EOWG's opinion on the need for supporting materials.<br>Survey opening 4 December and closing 9 December.
+
+=== Future Curricula Development ===
+
+* Development of second curriculum:
+** Developer (current editor's proposal. We have a great variety of W3C resources that we can use to build the curriculum.
+** This role is one with high impact on overall accessibility.
+
+=== Introduction to Web Accessibility ===
+
+==== September 2019 ====
 
 * Unit 5; reviewing title and general scope/structure.
 ** Friday September 6th. Proposing a new title: "Applying and managing Accessibility" changed to "Getting Started with Accessibility"
@@ -171,7 +184,7 @@ These are tentative dates for discussion and surveys in EOWG for the WAI-Curricu
 ** Survey closes Wednesday September 18th 
 ** Comments discussed Friday September 20th
 
-=== July - August 2019 ===
+==== July - August 2019 ====
 
 * Unit 5 complete draft review:
 ** Survey opens Monday July 22nd.
