@@ -1,16 +1,14 @@
-== Schedule ==
-
 These are tentative dates for surveys and discussions in EOWG for the WAI-Curricula. 
 
-=== Developing Supporting Materials ===
+== Developing Supporting Materials ==
 
 * [https://www.w3.org/WAI/EO/wiki/WAI_Curricula/Supporting_Materials/ Requirements Analysis for Supporting Materials].
 ** [https://www.w3.org/2002/09/wbs/35532/spra/ Survey] to collect EOWG's opinion on the need for supporting materials. Survey 4-11 December.
 ** First draft for supporting materials added to the Introduction to Web Accessibility Curriculum. Survey from February 5-11. Discussion February 14th. 
 
-=== Future Curricula Development ===
+== Future Curricula Development ==
 
-* Development of second curriculum for developer, as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13]
+* Second curriculum for developer, [https://wai-curricula.netlify.com/curricula/developing-accessible-content/ Developing Accessible Content]as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13]
 ** Survey on outline of second curriculum: January 29-4 February. Discussion February 7th.
 ** Implementation of suggestions from first round of discussion. Survey February 19-25. Discussion February 28th.
 
