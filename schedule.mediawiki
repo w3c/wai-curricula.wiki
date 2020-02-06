@@ -4,7 +4,9 @@ These are tentative dates for surveys and discussions in EOWG for the WAI-Curric
 
 * [https://www.w3.org/WAI/EO/wiki/WAI_Curricula/Supporting_Materials/ Requirements Analysis for Supporting Materials].
 ** [https://www.w3.org/2002/09/wbs/35532/spra/ Survey] to collect EOWG's opinion on the need for supporting materials. Survey 4-11 December.
+<!--
 ** First draft for supporting materials added to the Introduction to Web Accessibility Curriculum. Survey from February 5-11. Discussion February 14th. 
+-->
 
 == Future Curricula Development ==
 
