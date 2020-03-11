@@ -1,5 +1,19 @@
 These are tentative dates for surveys and discussions in EOWG for the WAI-Curricula. 
 
+== Curricula Development ==
+
+=== Second curriculum for developers, ===
+
+[https://wai-curricula.netlify.com/curricula/developing-accessible-content/ Developing Accessible Content] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13]
+* upcoming work:
+** Complete draft -- survey 3-13 April -- Discussion April 17.
+** Thorough review -- Survey 1-11 May -- Discussion Cay 15th.
+** Approval to publish survey May 29-8 June. -- Discussion June 12.
+* Passed work and surveys:
+** Survey on outline of second curriculum: [https://www.w3.org/2002/09/wbs/35532/dacfrsilo/results/ Survey January 29-4 February]. [https://www.w3.org/2020/02/07-eo-minutes.html# Discussion February 7th].
+** Implementation of suggestions from first round of discussion (learning outcomes for modules and topics). [ Survey 2-9 March]. Discussion March 13.
+-->
+
 == Developing Supporting Materials ==
 
 * [https://www.w3.org/WAI/EO/wiki/WAI_Curricula/Supporting_Materials/ Requirements Analysis for Supporting Materials].
@@ -8,8 +22,3 @@ These are tentative dates for surveys and discussions in EOWG for the WAI-Curric
 ** First draft for supporting materials added to the Introduction to Web Accessibility Curriculum. Survey from February 5-11. Discussion February 14th. 
 -->
 
-== Curricula Development ==
-
-* Second curriculum for developers, [https://wai-curricula.netlify.com/curricula/developing-accessible-content/ Developing Accessible Content]as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13]
-** Survey on outline of second curriculum: January 29-4 February. Discussion February 7th.
-** Implementation of suggestions from first round of discussion (learning outcomes for modules and topics). Materials available by February 28.
