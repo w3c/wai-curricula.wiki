@@ -9,7 +9,7 @@ These are tentative dates for surveys and discussions in EOWG for the WAI-Curric
 ** Complete draft: Survey 3-13 April. Discussion April 17.
 ** Thorough review. Survey 1-11 May. Discussion May 15th.
 ** Approval to publish survey May 29-8 June. Discussion June 12.
-* Passed work and surveys:
+* Previous work and surveys:
 ** Survey on outline of second curriculum: [https://www.w3.org/2002/09/wbs/35532/dacfrsilo/results/ Survey January 29-4 February]. [https://www.w3.org/2020/02/07-eo-minutes.html# Discussion February 7th].
 ** Implementation of suggestions from first round of discussion (learning outcomes for modules and topics). [https://www.w3.org/2002/09/wbs/35532/wai-curricula-2nd-curriculum-eagle-rev/ Survey 2-9 March]. Discussion March 13.
 
