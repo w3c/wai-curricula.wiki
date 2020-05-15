@@ -7,9 +7,9 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 [https://wai-curricula.netlify.com/curricula/developing-accessible-content/ Developing Accessible Content] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
 
 ==== Upcoming work ====
-
+ 
 * May 19: 
-May 26: A closer look at Supporting materials.<br>Do the additions in the overview page help better understand the scope of this work?<br>Do the outlines proposed help instructors to better determine the appropriate timing for their courses?<br>Do the additions under "Course indicator" help HR professionals procurers to compare and select courses?
+* May 26: A closer look at Supporting materials.<br>Do the additions in the overview page help better understand the scope of this work?<br>Do the outlines proposed help instructors to better determine the appropriate timing for their courses?<br>Do the additions under "Course indicator" help HR professionals procurers to compare and select courses?
 
 ==== Previous work and surveys: ====
 
