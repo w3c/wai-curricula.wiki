@@ -19,7 +19,7 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 
 * Survey on outline of second curriculum: [https://www.w3.org/2002/09/wbs/35532/dacfrsilo/results/ Survey January 29-4 February]. [https://www.w3.org/2020/02/07-eo-minutes.html# Discussion February 7th].
 * Implementation of suggestions from first round of discussion (learning outcomes for modules and topics). [https://www.w3.org/2002/09/wbs/35532/wai-curricula-2nd-curriculum-eagle-rev/ Survey 2-9 March]. Discussion March 13.
-* April 14: first meeting. Discussing timeline proposed and next steps
+* April 14: first Task Force meeting. Discussing timeline proposed and next steps
 * April 21: a closer look at learning outcomes for the modules and topics in the first draft. Is there anything missing? Anything that should be included?
 * April 28: (no teleconference). A closer look at learning outcomes for the modules and topics in the first draft. [https://www.w3.org/2002/09/wbs/35532/wai-curricula-tf-learning-outcomes-revie/results Survey results].
 * May 5: A closer look at the teaching ideas for topics. Is there anything missing? Anything we should include?
