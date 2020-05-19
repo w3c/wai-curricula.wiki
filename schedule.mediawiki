@@ -9,11 +9,15 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 ==== Upcoming work ====
  
 * May 19: continue work on teaching ideas based on survey feedback and restructuring some topics for modules 1 and 2.
-* May 26: Expect to finish work on restructuring topics. Include work in module 6.
-* June 2: a closer look at teaching activities.
+* May 26: Expect to complete work on modules 1 and 2. Survey open through June 1.
+* June 2: Discussing survey results of modules 1 and 2
+
+
+<!--
 * June 9: Discussing survey results about teaching activities.
 * June 16: start of complete draft review and survey.
 * June 23: Discussing results of survey for complete draft review. IF OK, will send to overall EOWG for thorough review.
+-->
 
 ==== Previous work and surveys: ====
 
