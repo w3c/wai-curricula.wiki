@@ -1,5 +1,10 @@
 ## Success Criteria Covered
 
+This page presents success of criteria of level A and AA and its level of coverage in the [Development Accessible Content](https://wai-curricula.netlify.com/curricula/developing-accessible-content/) curriculum.
+
+For those who are not covered in the above curriculum, plans for future coverage are included.
+
+
 | Success Criterion | Level of Coverage |
 | --- | --- |
 | 1.1.1 Non-text Content Level A | Covered in [Module 3: Images and Pgraphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
