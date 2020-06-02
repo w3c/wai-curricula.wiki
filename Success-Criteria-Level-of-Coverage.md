@@ -23,7 +23,6 @@ For those who are not covered in the above curriculum, plans for future coverage
 | 1.4.10 Reflow | Not covered. Planned to cover it in designers curriculum. |
 | 1.4.11 Non-text Contrast | Not covered. Planned to cover it in designers curriculum. |
 | 1.4.12 Text Spacing | Not covered. Planned to cover it in designers curriculum. |
-
 | 1.4.13 Content on Hover or Focus | Work needs to be done to cover it in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.1.1 Keyboard | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
 | 2.1.2 No Keyboard Trap | Work needs to be done to cover it in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
@@ -32,7 +31,7 @@ For those who are not covered in the above curriculum, plans for future coverage
 | 2.2.2 Pause, Stop, Hide | Work needs to be done to cover it in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.3.1 Three Flashes or Below Threshold | Not covered. Planned to cover it in content authors curriculum. |
 | 2.4.1 Bypass Blocks | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
-| 2.4.2 Page Titled | Coveread in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
+| 2.4.2 Page Titled | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
 | 2.4.3 Focus Order | Covered in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.4.4 Link Purpose (In Context) | Not covered. Planned to cover it in content authors curriculum. |
 | 2.4.5 Multiple Ways | ,Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
