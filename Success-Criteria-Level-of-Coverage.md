@@ -38,12 +38,15 @@ For those who are not covered in the above curriculum, plans for future coverage
 | 2.4.6 Headings and Labels | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
 | 2.4.7 Focus Visible | Covered in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.5.1 Pointer Gestures | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
+| 2.5.2 Pointer Cancellation | Not currently covered. |
 | 2.5.3 Label in Name | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.5.4 Motion Actuation | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
-| 3.1. Language of Page | Covered in [Module 3: Images and Graphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
+| 3.1.1 Language of Page | Covered in [Module 3: Images and Graphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
 | 3.1.2 Language of Parts | Covered in [Module 3: Images and Graphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
 | 3.2.1 On Focus | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 3.2.2 On Input | Not currently covered. Work needs to be done to cover it in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
+| 3.2.3 Consistent Navigation | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
+| 3.2.4 Consistent Identification | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
 | 3.3.1 Error Identification | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
 | 3.3.2 Labels or Instructions | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
 | 3.3.3 Error Suggestion | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
