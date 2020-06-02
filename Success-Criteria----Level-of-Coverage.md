@@ -9,7 +9,7 @@
 | 1.2.4 Captions (Live) | Not covered. Planned to cover it in content authors curriculum. |
 | 1.2.5 Audio Description (Prerecorded) | Not covered. Planned to cover it in content authors curriculum. |
 | 1.3.1 Info and Relationships | Is covered in practically all the modules in this curriculum. |
-| 1.3.2 Meaningful Sequence | Not covered clearly. Work needs to be done in module 1, where Shadia Nd I think it fits. |
+| 1.3.2 Meaningful Sequence | Not covered clearly. Work needs to be done in module 1, where Shadi and I think it fits. |
 | 1.3.3 Sensory Characteristics | Not covered. Planned to cover it in content authors curriculum. |
 | 1.3.4 Orientation | Not covered. Planned to cover it in designers curriculum. |
 | 1.3.5 Identify Input Purpose | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
