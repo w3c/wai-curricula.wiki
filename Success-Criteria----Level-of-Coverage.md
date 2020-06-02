@@ -2,7 +2,6 @@
 
 | Success Criterion | Level of Coverage |
 | --- | --- |
-
 | 1.1.1 Non-text Content Level A | Covered in [Module 3: Images and Pgraphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
 | 1.2.1 Audio-only and Video-only (Prerecorded) | Not covered. Planned to cover it in content authors curriculum. |
 | 1.2.2 Captions (Prerecorded) | Not covered. Planned to cover it in content authors curriculum. |
