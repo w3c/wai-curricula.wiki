@@ -11,11 +11,11 @@ For those who are not covered in the above curriculum, plans for future coverage
 | 1.2.4 Captions (Live) | Not covered. Planned to cover it in content authors curriculum. |
 | 1.2.5 Audio Description (Prerecorded) | Not covered. Planned to cover it in content authors curriculum. |
 | 1.3.1 Info and Relationships | Is covered in practically all the modules in this curriculum. |
-| 1.3.2 Meaningful Sequence | Not covered clearly. Work needs to be done in module 1, where Shadi and I think it fits. |
+| 1.3.2 Meaningful Sequence | Covered in [module 1](https://wai-curricula.netlify.app/curricula/developing-accessible-content/page-structure/). |
 | 1.3.3 Sensory Characteristics | Not covered. Planned to cover it in content authors curriculum. |
 | 1.3.4 Orientation | Not covered. Planned to cover it in designers curriculum. |
 | 1.3.5 Identify Input Purpose | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
-| 1.4.1 Use of Color | Not covered. | Planned to cover it in designers curriculum.
+| 1.4.1 Use of Color | Not covered. Planned to cover it in designers curriculum. |
 | 1.4.2 Audio Control | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 1.4.3 Contrast (Minimum) | Not covered. Planned to cover it in designers curriculum. |
 | 1.4.4 Resize text | Not covered. Planned to cover it in designers curriculum. |
@@ -29,23 +29,23 @@ For those who are not covered in the above curriculum, plans for future coverage
 | 2.1.4 Character Key Shortcuts | Work needs to be done to cover it in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.2.1 Timing Adjustable | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
 | 2.2.2 Pause, Stop, Hide | Work needs to be done to cover it in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
-| 2.3.1 Three Flashes or Below Threshold | Not covered. Planned to cover it in content authors curriculum. |
+| 2.3.1 Three Flashes or Below Threshold | Not covered. Planned to cover it in designers curriculum. |
 | 2.4.1 Bypass Blocks | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
 | 2.4.2 Page Titled | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
-| 2.4.3 Focus Order | Covered in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
-| 2.4.4 Link Purpose (In Context) | Not covered. Planned to cover it in content authors curriculum. |
-| 2.4.5 Multiple Ways | ,Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
+| 2.4.3 Focus Order | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
+| 2.4.4 Link Purpose (In Context) |Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). Also in content authors curricula. 
+| 2.4.5 Multiple Ways | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
 | 2.4.6 Headings and Labels | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
-| 2.4.7 Focus Visible | Covered in [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
+| 2.4.7 Focus Visible | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
 | 2.5.1 Pointer Gestures | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
-| 2.5.2 Pointer Cancellation | Not currently covered. |
+| 2.5.2 Pointer Cancellation | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.5.3 Label in Name | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 2.5.4 Motion Actuation | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
-| 3.1.1 Language of Page | Covered in [Module 3: Images and Graphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
-| 3.1.2 Language of Parts | Covered in [Module 3: Images and Graphics](https://wai-curricula.netlify.com/curricula/developing-accessible-content/images-and-graphics/). |
+| 3.1.1 Language of Page | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
+| 3.1.2 Language of Parts | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
 | 3.2.1 On Focus | Not currently covered. Work needs to be done to add it to [Module 6: Widgets](https://wai-curricula.netlify.com/curricula/developing-accessible-content/widgets). |
 | 3.2.2 On Input | Not currently covered. Work needs to be done to cover it in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
-| 3.2.3 Consistent Navigation | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
+| 3.2.3 Consistent Navigation | Covered in [Module 2: Navigation and Menus](https://wai-curricula.netlify.com/curricula/developing-accessible-content/navigation-and-menus/). |
 | 3.2.4 Consistent Identification | Covered in [Module 1: Page Structure](https://wai-curricula.netlify.com/curricula/developing-accessible-content/page-structure/). |
 | 3.3.1 Error Identification | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
 | 3.3.2 Labels or Instructions | Covered in [Module 5: Forms](https://wai-curricula.netlify.com/curricula/developing-accessible-content/forms/). |
