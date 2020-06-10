@@ -8,11 +8,10 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 
 ==== Upcoming work ====
  
-* Survey 15-22 June on complete drafts for modules 1-5.
-* June 23: Discussing results of survey on modules 1-5.
-* Survey 22-29 June on module 6.vey for complete draft review. IF OK, will send to overall EOWG for thorough review.
-
-* June 30: Discussing survey results on module 6 and remaining issues.
+* Survey 15-22 June on complete drafts for modules 1-3.
+* June 23: Discussing results of survey on modules 1-3.
+* Survey 22-29 June on module 4-6. 
+* June 30: Discussing survey results on modules 4-6 and remaining issues.
 * Early July: Whole curricula sent for all EOWG review.
 
 ==== Previous work and surveys: ====
