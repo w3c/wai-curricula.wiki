@@ -19,18 +19,39 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
 * Topic: Section Headings
 ** Added learning outcome: "explain how headings provide a summary of page content that can be navigated by assistive technologies such as screen readers"
 
-==== Module 2: Nativagional Menus ====
+==== Module 2: Navigational Menus ====
 
 * Added learning outcome for module: "identify and code appropriate keyboard controls for interactive menus"
 
 ==== Module 3: Images and Graphics ====
 
 * Topic: Complex Images
-*** Reduced scope of asessment<br>
-Original: "Practical — Students are shown charts and graphics without descriptions and are asked to provide them. Assess how students provide adequate descriptions for complex images".<br>
-Proposed: "Practical &mdash; Students are asked to code descriptions for a set of given charts and graphics. Assess how students code descriptions for complex images".<br>
-Rationale: While providing descriptions for simple and functional images may be one of the developer tasks, providing descriptions for complex images may be out-of-scope for many developers.
+** Reduced scope of assessment<br>Original: "Practical — Students are shown charts and graphics without descriptions and are asked to provide them. Assess how students provide adequate descriptions for complex images"<br>Proposed: "Practical &mdash; Students are asked to code descriptions for a set of given charts and graphics. Assess how students code descriptions for complex images".<br>Rationale: While providing descriptions for simple and functional images may be one of the developer tasks, providing descriptions for complex images may be out-of-scope for many developers.
+==== Module 4: Tabular INformation ====
 
+* Added learning outcome for module: "summarize related requirements for authors and designers to provide information about the relationships between header and data cells"
+* Topic: Simple tables
+** Reworded learning outcome: "define simple tables as those which contain one row or column header"
+** added learning outcome for topic: "summarize related requirements for designers and content authors to use CSS techniques for avoiding table layout designs"
+** Reworded ideas for assessment: "Practical &mdash; A simple table is presented to Students. They are asked to identify the table's headers and to code them using the `th` element. Assess students’ understanding of the `th` element."
+* Topic: Complex tables
+** Reworded learning outcome for topic: "define complex tables as those which contain multiple row and column headers"
+* Added further explanations for scope: "Demonstrate the use of the HTML attribute `scope` and its values `row`, `col`, `rowgroup`, and `colgroup`, to code the direction of the headers. Explain that these values indicate headers for row, column, group of rows, and group of columns respectively."
+* Topic: Table Summaries and Descriptions
+** Qualified uses for the attribute summary in learning outcomes: "the HTML attribute `summary` (recommended for fallback purposes)"
+** Qualified teaching ideas about the summary element: "[...] Emphasize that it is obsolete according to the HTML5 specification and should, therefore, be used with caution. [...]"
+* Clarifying assessment for module: "Short Answer Questions &mdash; Students are directed to a web page where there are several tables. Then they  are asked to explore these tables using an accessibility evaluation extension and to provide all table header and data cells. Assess how students analyze if a table is coded appropriately to reflect its"
+
+==== Modul 5: Forms and Input Elements ====
+
+* Added [https://www.w3.org/WAI/WCAG21/quickref/#label-in-name WCAG 2 Success Criterion 2.5.3 Label in Name] to competencies for instructors.
+* Topic: Form Labels
+** Qualify uses for each of the elements and attributes mentioned in learning outcomes for topic:
+*** code labels and input field associations using:
+  **** the HTML attribute `for` (when an explicit association is needed)
+  **** the WAI-ARIA attributes `aria-label` or `aria-labelledby` (when the label text needs to be visually hidden)
+  **** the HTML element `title` (when the label text needs to be visually hidden)
+** Added learning outcome for topic: "explain how labels are used by users of voice control software to activate and interact with form controls"
 ---------
 
 === Previous work and surveys: ===
