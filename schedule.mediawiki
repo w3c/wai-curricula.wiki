@@ -4,7 +4,12 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 
 [https://wai-curricula.netlify.app/curricula/developing-accessible-content/ Developing Accessible Content] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
 
-Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/curriculum-developer-monkey-review/results EOWG's Monkey Review] survey and [Brainstorm [https://www.w3.org/2002/09/wbs/35532/curricula-brainstorming-resource-title/results Brainstorm for clarifying curriculum titles].
+Task Force discussing changes based on
+* [https://www.w3.org/2002/09/wbs/35532/curriculum-developer-monkey-review/results EOWG's Monkey Review] survey, and
+* [https://www.w3.org/2002/09/wbs/35532/curricula-brainstorming-resource-title/results Brainstorm for clarifying curriculum titles].
+
+Preview:
+https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-accessible-content/
 
 === Proposed changes ===
 
@@ -27,12 +32,13 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
 
 * Topic: Complex Images
 ** Reduced scope of assessment<br>Original: "Practical — Students are shown charts and graphics without descriptions and are asked to provide them. Assess how students provide adequate descriptions for complex images"<br>Proposed: "Practical &mdash; Students are asked to code descriptions for a set of given charts and graphics. Assess how students code descriptions for complex images".<br>Rationale: While providing descriptions for simple and functional images may be one of the developer tasks, providing descriptions for complex images may be out-of-scope for many developers.
+
 ==== Module 4: Tabular Information ====
 
 * Added learning outcome for module: "summarize related requirements for authors and designers to provide information about the relationships between header and data cells"
 * Topic: Simple tables
 ** Reworded learning outcome: "define simple tables as those which contain one row or column header"
-** added learning outcome for topic: "summarize related requirements for designers and content authors to use CSS techniques for avoiding table layout designs"
+** Added learning outcome for topic: "summarize related requirements for designers and content authors to use CSS techniques for avoiding table layout designs"
 ** Reworded ideas for assessment: "Practical &mdash; A simple table is presented to Students. They are asked to identify the table's headers and to code them using the `th` element. Assess students’ understanding of the `th` element."
 * Topic: Complex tables
 ** Reworded learning outcome for topic: "define complex tables as those which contain multiple row and column headers"
@@ -42,7 +48,7 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
 ** Qualified teaching ideas about the summary element: "[...] Emphasize that it is obsolete according to the HTML5 specification and should, therefore, be used with caution. [...]"
 * Clarifying assessment for module: "Short Answer Questions &mdash; Students are directed to a web page where there are several tables. Then they  are asked to explore these tables using an accessibility evaluation extension and to provide all table header and data cells. Assess how students analyze if a table is coded appropriately to reflect its"
 
-==== Modul 5: Forms and Input Elements ====
+==== Module 5: Forms and Input Elements ====
 
 * Added [https://www.w3.org/WAI/WCAG21/quickref/#label-in-name WCAG 2 Success Criterion 2.5.3 Label in Name] to competencies for instructors.
 * Topic: Form Labels
