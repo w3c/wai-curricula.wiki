@@ -20,7 +20,8 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 * Changed competencies section in several modules for consistency.
 
 ==== Overview Page ====
-[ * Added topic [https://www.w3.org/WAI/curricula/introduction-to-web-accessibility/getting-started-with-accessibility/#topic-accessibility-in-an-existing-project Accessibility in an Existing Project] to "Prerequisites for Students".
+
+* Added topic [https://www.w3.org/WAI/curricula/introduction-to-web-accessibility/getting-started-with-accessibility/#topic-accessibility-in-an-existing-project Accessibility in an Existing Project] to "Prerequisites for Students".
 
 ==== Module 1: Structure and Semantics ====
 
