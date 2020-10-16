@@ -10,9 +10,9 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
 
 ==== General ====
 
-* Change title to "Curricula for Developers" -- Rationale: It better communicates to the audience it addresses and better inentifies the scope of the resource.
-* Change explanatory sentence at the "topics to teach level" from "Optional topics to achieve the learning outcomes" to "Topics to achieve the learning outcomes". Rationale: A specific order or teaching method is not required, but all of the topics are recommended for the teaching sequence.
-* Changed assessment to guide students to use ATs to interact with headings, regions, form elemnts, etc from "Short answer questions" to"Practice", as it better reflects the assessment type.
+* Change title to "Curricula for Developers" -- Rationale: It better communicates to the audience it addresses and better identifies the scope of the resource.
+* Change explanatory sentence at the "topics to teach level" from "Optional topics to achieve the learning outcomes" to "Topics to achieve the learning outcomes". Rationale: A specific order or teaching method is not required, but all topics are recommended for the teaching sequence.
+* Changed assessment to guide students to use ATs to interact with headings, regions, form elements, etc. from "Short answer questions" to "Practice", as it better reflects the assessment type.
 
 ==== Module 1: Structure and Semantics ====
 
@@ -27,7 +27,7 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
 
 * Topic: Complex Images
 ** Reduced scope of assessment<br>Original: "Practical — Students are shown charts and graphics without descriptions and are asked to provide them. Assess how students provide adequate descriptions for complex images"<br>Proposed: "Practical &mdash; Students are asked to code descriptions for a set of given charts and graphics. Assess how students code descriptions for complex images".<br>Rationale: While providing descriptions for simple and functional images may be one of the developer tasks, providing descriptions for complex images may be out-of-scope for many developers.
-==== Module 4: Tabular INformation ====
+==== Module 4: Tabular Information ====
 
 * Added learning outcome for module: "summarize related requirements for authors and designers to provide information about the relationships between header and data cells"
 * Topic: Simple tables
@@ -52,6 +52,17 @@ Task Force discussing changes based on [https://www.w3.org/2002/09/wbs/35532/cur
   **** the WAI-ARIA attributes `aria-label` or `aria-labelledby` (when the label text needs to be visually hidden)
   **** the HTML element `title` (when the label text needs to be visually hidden)
 ** Added learning outcome for topic: "explain how labels are used by users of voice control software to activate and interact with form controls"
+* Topic: Form Instructions
+** Added learning outcome: “summarize related requirements for designers to provide mechanisms that consolidate already entered data”
+* Topic: Validation and Notifications
+** Added learning outcome for topic: “explain how each of these methods of notifications benefit people with disabilities”
+* Re-scoped assessment for module: “Practical &mdash; Students are guided to fill in form controls using mechanisms that assistive technologies provide to move to next and previous form control or to show all form controls in an isolated list. Assess students' knowledge of mechanisms of assistive technologies to interact and fill in form controls.”
+
+==== Module 6: Custom Widgets ====
+
+* Topic: Keyboard and Focus Management
+** Added learning outcome for topic: “* summarize related requirements for designers to provide different choices for users when selecting options in complex widgets, such as typing to narrow results”
+
 ---------
 
 === Previous work and surveys: ===
