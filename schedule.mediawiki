@@ -15,10 +15,7 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 
 ==== General ====
 
-* Change explanatory sentence at the "topics to teach level":
-<br>from: "Optional topics to achieve the learning outcomes"
-<br>to "Topics to achieve the learning outcomes".
-<br>Rationale: A specific order or teaching method is not required, but all topics are recommended for the teaching sequence.
+* Change explanatory sentence at the "topics to teach level":<br>from "Optional topics to achieve the learning outcomes"<br>to "Topics to achieve the learning outcomes".<br>Rationale: A specific order or teaching method is not required, but all topics are recommended for the teaching sequence.
 * Changed assessment to guide students to use ATs to interact with headings, regions, form elements, etc. from "Short answer questions" to "Practice", as it better reflects the assessment type.
 * Changed competencies section in several modules for consistency.
 
