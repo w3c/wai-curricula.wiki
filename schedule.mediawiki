@@ -16,8 +16,8 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 ==== General ====
 
 * Change explanatory sentence at the "topics to teach level":<br>from "Optional topics to achieve the learning outcomes"<br>to "Topics to achieve the learning outcomes".<br>Rationale: A specific order or teaching method is not required, but all topics are recommended for the teaching sequence.
-* Changed assessment to guide students to use ATs to interact with headings, regions, form elements, etc. from "Short answer questions" to "Practice", as it better reflects the assessment type.
-* Changed competencies section in several modules for consistency.
+* Changed idea to assess knowledge for module: "Practical &mdash; Students are guided to use mechanisms that assistive technologies provide to [...]" from "Short answer questions" to "Practical", as it better reflects the assessment type.
+* Changed "competencies" section in several modules for consistency.
 
 ==== Module 1: Structure and Semantics ====
 
@@ -53,11 +53,11 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 
 * Added [https://www.w3.org/WAI/WCAG21/quickref/#label-in-name WCAG 2 Success Criterion 2.5.3 Label in Name] to competencies for instructors.
 * Topic: Form Labels
-** Qualify uses for each of the elements and attributes mentioned in learning outcomes for topic:
+** Qualify uses for each of the elements and attributes mentioned in learning outcomes for topic:<blockquote>
 *** code labels and input field associations using:
   **** the HTML attribute `for` (when an explicit association is needed)
   **** the WAI-ARIA attributes `aria-label` or `aria-labelledby` (when the label text needs to be visually hidden)
-  **** the HTML element `title` (when the label text needs to be visually hidden)
+  **** the HTML element `title` (when the label text needs to be visually hidden)</blockquote>
 ** Added learning outcome for topic: "explain how labels are used by users of voice control software to activate and interact with form controls"
 * Topic: Form Instructions
 ** Added learning outcome: “summarize related requirements for designers to provide mechanisms that consolidate already entered data”
