@@ -72,7 +72,7 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 
 * Topic: Keyboard and Focus Management
 ** Added learning outcome for topic: “* summarize related requirements for designers to provide different choices for users when selecting options in complex widgets, such as typing to narrow results”
-
+** Reworded assessment: "> * Short Answer Questions &mdash; Students are asked to provide all the possible values for the `tabindex` element and to explain what each of those values means. Assess students' knowledge of the attribute `tabindex` and its values."
 ---------
 
 === Previous work and surveys: ===
