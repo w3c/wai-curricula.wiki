@@ -61,6 +61,8 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 ** Added learning outcome for topic: "explain how labels are used by users of voice control software to activate and interact with form controls"
 * Topic: Form Instructions
 ** Added learning outcome: “summarize related requirements for designers to provide mechanisms that consolidate already entered data”
+* Topic: Time Limits
+** Added teaching idea around different types of time limits: "* Demonstrate examples of different types of time limits, such as banking site timeouts, ticket purchasing countdowns and timeouts, assessment timings, inactivity timeouts, or chatbot timeouts."
 * Topic: Validation and Notifications
 ** Added learning outcome for topic: “explain how each of these methods of notifications benefit people with disabilities”
 * Re-scoped assessment for module: “Practical &mdash; Students are guided to fill in form controls using mechanisms that assistive technologies provide to move to next and previous form control or to show all form controls in an isolated list. Assess students' knowledge of mechanisms of assistive technologies to interact and fill in form controls.”
