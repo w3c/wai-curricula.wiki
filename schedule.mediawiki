@@ -46,7 +46,8 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 * Topic: Table Summaries and Descriptions
 ** Qualified uses for the attribute summary in learning outcomes: "the HTML attribute `summary` (recommended for fallback purposes)"
 ** Qualified teaching ideas about the summary element: "[...] Emphasize that it is obsolete according to the HTML5 specification and should, therefore, be used with caution. [...]"
-* Clarifying assessment for module: "Short Answer Questions &mdash; Students are directed to a web page where there are several tables. Then they  are asked to explore these tables using an accessibility evaluation extension and to provide all table header and data cells. Assess how students analyze if a table is coded appropriately to reflect its"
+* Clarifying assessment for module: "Short Answer Questions &mdash; Students are directed to a web page where there are several tables. Then they are asked to use an accessibility evaluation extension to provide all table header and data cells they have found. Assess how students analyze if a table is coded appropriately to reflect its structure."
+* Added idea to assess knowledge for module: "* Practical &mdash; Students are guided to use mechanisms that assistive technologies provide to move to next and previous table, to move between table cells, and to show all the tables of a web page in an isolated list. Assess students’ knowledge of mechanisms of assistive technologies to move through tables."
 
 ==== Module 5: Forms and Input Elements ====
 
