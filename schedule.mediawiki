@@ -4,14 +4,14 @@ These are tentative dates for surveys and discussions in EOWG WAI Curricula Task
 
 [https://wai-curricula.netlify.app/curricula/developing-accessible-content/ Developing Accessible Content] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
 
+=== 16 October 2020 ===
+
 Task Force discussing changes based on
 * [https://www.w3.org/2002/09/wbs/35532/curriculum-developer-monkey-review/results EOWG's Monkey Review] survey, and
 * [https://www.w3.org/2002/09/wbs/35532/curricula-brainstorming-resource-title/results Brainstorm for clarifying curriculum titles].
 
 Preview:
 https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-accessible-content/
-
-=== 16 October 2020 ===
 
 ==== General ====
 
