@@ -1,8 +1,86 @@
-These are tentative dates for surveys and discussions in EOWG WAI Curricula Task Force. 
+These page provides a schedule of previous, current, and future work on the WAI Curricula as well as changelogs when appropriate.
 
-== Curriculum for Developers ==
+== Developer Modules ==
 
-[https://wai-curricula.netlify.app/curricula/developing-accessible-content/ Developing Accessible Content] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
+[https://wai-curricula.netlify.app/curricula/developer-modules/ Developer Modules] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
+
+=== January 26 2021 ===
+
+List of changes after late December [https://www.w3.org/2002/09/wbs/35532/curricula-review-before-butterfly/results curricula survey].
+
+See current preview at [https://wai-curricula.netlify.app/curricula/developer-modules Developer Modules Editor's Draft]
+
+==== Overall Changes ====
+
+* Introductory bullets -- Changed "demonstrate how people with disabilities use ..." to "how people with disabilities rely on". <br>Rationale: People with disabilities often do not use these coding techniques directly, but rely on them to better interact with the Web
+* Learning outcomes
+** Changed "code" or "mark up" to "write code" or "write markup". <br>Rationale: These words can be both a name and a verb, thus being ambiguous.
+** Clarified "markup" and "code"" in learning outcomes <br>"markup" refers to only HTML and WAI-ARIA, whereas "code" refers to coding abilities involving CSS and/or JavaScript.
+** Changed "recite related requirements (...)" to "describe related requirements (...)". <br>Rationale: "Describe" better communicates the learning objective.
+* Topics to Teach -- Changed "Topics to support the teaching sequence" to "Topics to achieve the learning outcomes". <br>Rationale: The latter better communicates the objective of this section.
+* First "expand all" button moved before the heading "Competencies" to avoid confusion as to which section this button expands/collapses.
+* Teaching Ideas
+** Qualified expression "speech and mainstream technologies" where appropriate to better reflect assistive technologies and adaptive strategies.
+** Some references to Stories of People with Disabilities now references to the overview page on How People with Disabilities Use the Web, as specific references to stories were misleading.
+* Ideas to Assess Knowledge
+** General pass on passive voice to active voice. For example: "Students are presented with (...)" -> "Give students (...)"
+** Changed "guide" to "supervise". <br>Rationale: better align wording with the purpose of these ideas.
+* Reordered teaching resources for all modules -- most relevant at the top, repeated ones at the end.
+
+==== Module 1: Page Structure ====
+
+* Changed "processing" to "interpreting" for clarity in
+** Learning Outcomes for Module -- "write markup for page meta-information to facilitate identification and interpretation" 
+** Learning Outcomes for Topic "Page Orientation and Navigation" -- "write markup for the primary language of web pages to allow correct interpretation by assistive technologies"
+* Added "and style" to "mark up and style content so that it has a distinguishable focus indicator"
+* Changed name for topic "Page composition" to "Page Orientation and Navigation"
+* Added references to WCAG 2 Success Criterion 2.4.4 Link Purpose (In Context) in "Competencies" section.
+
+==== Module 2: Menus ====
+
+* Qualified learning outcomes for module to better reflect resizing and communication of state: <br>"write code for menus to resize depending on different viewport sizes" and <br>"write code to communicate the state of fly-out menus to people using different assistive technologies and adaptive strategies"
+* Topic "Menu structure"
+** Teaching ideas, first bullet, -- Added references to navigational regions and headings: "Students identify the regions of the page that contain the menus and mark them up using navigation regions or headings where appropriate. Assess students' use of the HTML element `nav` or headings where appropriate to mark up menus"
+** Teaching ideas, third bullet -- Added specific references to text within the HTML element `a`: <br>" "Practical &mdash; Students are presented with a menu and are asked to label its menu items."
+* Topic: Application Menus
+** Qualified scenarios to use application menus.
+
+==== Module 3: Images ====
+
+* Changed from "images and graphics" to "images" where appropriate for tersification.
+* Topic: Simple Images
+** Clarified introductory paragraph. <br>"Demonstrate how text alternatives allow people to access information included in images. Explain how text alternatives can be presented in different ways, for example visually in different text sizes, through text-to-speech, as braille, and as symbols. Explain different coding techniques to provide text alternatives for images."
+** Clarified teaching idea, third bullet --same image in different context may have different (or no) text alternative. <br>"Show different examples of informative images (including images of text) and contrast them with decorative images. Explain how context can affect the meaning of the same image. Emphasize how each context may require a different text alternative, including an empty text alternative when the image is decorative. (...)"
+* Topic: Complex Images
+** Qualified use cases where alt can be used in addition to figcaption, both in learning outcomes and teaching ideas.
+
+==== Module 4: Tables ====
+
+* Topic: Simple Tables
+** Last teaching idea split into two separate ones for clarity: one deals with alternative table renderings and the other recommends not to use layout tables.
+
+==== Module 5: Forms ====
+
+* Topic: Controls and Labels
+** Teaching idea, first bullet: Clarified scope for labels that are shown on hover or focus but need to be permanently available for assistive technologies. <br>"(...) Explain the use of other explicit associations using the HTML attribute title, the WAI-ARIA attributes aria-label or aria-labelledby, especially for cases where the label is only shown on hover or focus but still needs to be associated for assistive technologies. (...)"
+
+==== Module 7: Rich Applications ====
+
+* Topic: Structure and Relationships
+** Removed "which may each be individual widgets" from introductory paragraph. <br>
+** Added explicit references in learning outcomes to updating widgets and to the types of widgets in use. <br>"write code for updating applications and dynamically generated content with appropriate markup structures and semantics, including:" <br>(...)<br>"widgets, including menu bars, form controls, and custom widgets"
+** Teaching ideas, first bullet -- Changed example widgets. Now using "menu bar, main text area, or toolbar" to better point to different application widgets.
+** Teaching ideas, fourth bullet -- Changed to "different mechanisms to hide content from view, from the accessibility tree, or from both (...)" as opposed to only discussing the attribute aria-hidden.
+* Topic: Keyboard and Focus Interactions
+** Learning Outcome -- Added "ensure that the focus is placed appropriately when inline error messages are generated for application form controls"
+** Teaching ideas, fourth bullet --  Expanded on specific responsibilities per role, as previous wording was not clear enough about them.<br>"(...) Mention that coding keyboard and focus interactions is a developer's responsibility, whereas defining such interactions is a designer's responsibility. (...)"
+** Teaching ideas, fifth bullet -- Clarified scope: "mechanisms to communicate information about available keyboard shortcuts (...)".
+** Teaching Ideas, sixth bullet -- Clarified sentences about focus management within modal dialogs.<br>"Emphasize how focus remains within the boundaries of the dialogs when they have been coded appropriately. Explain that the contents that are not part of the modal dialog should not be focusable as long as the modal dialog is displayed. (...)"
+* Topic: Concurrent Notifications
+** Learning Outcomes: added explicit references to live region roles alert, status, role, marquee, and timer.
+** Teaching Ideas, first bullet -- Added explicit mentions to "requesting for new data" and "an address lookup", to better illustrate live regions indicating progress of change.
+** Teaching Ideas, second bullet -- Added specific mentions to "confirmation messages" and "progress bars to indicate timeouts" to better reflect high priority notification warnings.
+** Ideas to AssessKnowledge, second bullet -- Clarified scope. "messages for assistive technologies to indicate what is the currently loaded view".
 
 === 16 October 2020 ===
 
@@ -11,7 +89,7 @@ Task Force discussing changes based on
 * [https://www.w3.org/2002/09/wbs/35532/curricula-brainstorming-resource-title/results Brainstorm for clarifying curriculum titles].
 
 Preview:
-https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-accessible-content/
+https://deploy-preview-273--wai-curricula.netlify.com/curricula/developer-modules/
 
 ==== General ====
 
@@ -63,7 +141,7 @@ https://deploy-preview-273--wai-curricula.netlify.com/curricula/developing-acces
 ** Added learning outcome for topic: “summarize related requirements for designers to provide mechanisms that consolidate already entered data”
 * Topic: Time Limits
 ** Added teaching idea for topic around different types of time limits: "* Demonstrate examples of different types of time limits, such as banking site timeouts, ticket purchasing countdowns and timeouts, assessment timings, inactivity timeouts, or chatbot timeouts."
-** Added assessment for topicfor developers to identify mechanisms to stop, adjust, or extend time limits: "* Practical &mdash; Students are asked to find several websites where mechanisms to stop, adjust, or extend time limits are in place. They are asked to reference the website or functionality where those mechanisms are found. Assess how students identify mechanisms to stop, adjust, or extend time limits."
+** Added assessment for topic for developers to identify mechanisms to stop, adjust, or extend time limits: "* Practical &mdash; Students are asked to find several websites where mechanisms to stop, adjust, or extend time limits are in place. They are asked to reference the website or functionality where those mechanisms are found. Assess how students identify mechanisms to stop, adjust, or extend time limits."
 * Topic: Validation and Notifications
 ** Added learning outcome for topic: “explain how each of these methods of notifications benefit people with disabilities”
 * Re-scoped assessment for module: “Practical &mdash; Students are guided to fill in form controls using mechanisms that assistive technologies provide to move to next and previous form control or to show all form controls in an isolated list. Assess students' knowledge of mechanisms of assistive technologies to interact and fill in form controls.”
