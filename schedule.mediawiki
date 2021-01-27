@@ -27,6 +27,17 @@ See current preview at [https://wai-curricula.netlify.app/curricula/developer-mo
 ** Changed "guide" to "supervise". <br>Rationale: better align wording with the purpose of these ideas.
 * Reordered teaching resources for all modules -- most relevant at the top, repeated ones at the end.
 
+==== Developer Modules Overview Page ====
+
+* Introduction -- Reordered two first paragraphs for clarity.
+* Introduction, second paragraph, two and third bullets -- Added "demonstrate and explain" and "teach" respectively to encourage a practical approach for courses resulting from these modules.
+* Prerequisites from students
+** Changed explanatory paragraph to: "The developer modules are designed for students who have achieved the learning outcomes from the following subset of Foundation modules", as agreed in [https://www.w3.org/2021/01/08-eo-minutes#t05 EOWG Meeting Jan 8].
+** Added explanatory sentences for each of the listed modules and module topics.
+* Modules
+** Changed title to simply "modules" as we are not using the words "curriculum" and "curricula".
+** Added explanatory sentences for each of the listed modules and module topics.
+
 ==== Module 1: Page Structure ====
 
 * Changed "processing" to "interpreting" for clarity in
