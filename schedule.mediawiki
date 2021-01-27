@@ -75,6 +75,10 @@ See current preview at [https://wai-curricula.netlify.app/curricula/developer-mo
 * Topic: Controls and Labels
 ** Teaching idea, first bullet: Clarified scope for labels that are shown on hover or focus but need to be permanently available for assistive technologies. <br>"(...) Explain the use of other explicit associations using the HTML attribute title, the WAI-ARIA attributes aria-label or aria-labelledby, especially for cases where the label is only shown on hover or focus but still needs to be associated for assistive technologies. (...)"
 
+==== Module 6: Custom Widgets ====
+
+No specific changes apart from those mentioned in the general section.
+
 ==== Module 7: Rich Applications ====
 
 * Topic: Structure and Relationships
