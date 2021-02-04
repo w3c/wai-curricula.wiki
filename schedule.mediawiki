@@ -31,13 +31,13 @@ See current preview at [https://wai-curricula.netlify.app/curricula/developer-mo
 
 * General pass to tighten and tersify.
 * Changed titles to better communicate contents in each of the sections: Now we have:
-** Using these Curricula (previously Overview)
-** Contents
-** Structure and Terminology
-** Essentials for Teaching Accessibility (previously Tips)
+** "Using these Curricula" (previously "Overview")
+** "Contents"
+** "Structure and Terminology"
+** "Essentials for Teaching Accessibility" (previously "Tips")
 * Added information about specific modules according to the different situations proposed under bullets in "Using these curricula" (this was previously in a paragraph under the older "How to use" section)
-* Changed headings to list under "Essentials"
-* Under essentials, fourth bullet -- Added "Approach accessibility holistically. -- Communicate accessibility as part of the broader umbrella of inclusion and diversity [...]."
+* Changed headings to list under "Essentials for teaching accessibility"
+* Under "Essentials for teaching accessibility", fourth bullet -- Added "Approach accessibility holistically. -- Communicate accessibility as part of the broader umbrella of inclusion and diversity [...]."
 
 ==== Developer Modules Overview Page ====
 
