@@ -20,7 +20,7 @@ Students should be able to:
 * explain strategies that people with disabilities use to navigate within web pages
 * create designs that allow for multiple navigational mechanisms, such as search boxes, breadcrumb trails, or sitemaps, and provide developers with the necessary indications about their markup, styling, and functionality
 * create designs that allow users to bypass blocks of content and provide developers with the necessary indications about their placement, styling, and functionality
-* create designs that allow to present contents in a meaningful sequence, for example when accessing content using assistive technologies that rely on reading order or using devices that rely on focus order
+* create designs that allow people using assistive technologies and adaptive strategies to access contents in a meaningful sequence, 
 * create designs that allow for mechanisms to start and stop any animations present on a page, such as carousels
 * create designs that allow for clear and distinguishable focus indicators
 * create designs that allow users to operate navigational mechanisms using the keyboard and other input devices
@@ -43,7 +43,7 @@ Students should be able to:
 Students should be able to:
 
 * explain how people with disabilities rely on alternatives for images and multimedia content to access information contained in images and multimedia
-* identify and define different types of images from an accessibility perspective, such as informative, textual, decorative, functional, and complex images
+* identify and describe different types of images from an accessibility perspective, such as informative, textual, decorative, functional, and complex images
 * describe the different types of multimedia content (for example audio or video content), and relate each of them to the user needs of people with disabilities
 * provide appropriate text alternatives for images included in the design phase, such as logos or graphical components
 * provide text that allows users to identify graphical interactive elements such as links or menu items
@@ -65,7 +65,7 @@ Students should be able to:
 
 Students should be able to:
 
-* explain strategies that people with disabilities use to understand and take actions based on provided notifications an feedback
+* explain strategies that people with disabilities use to understand and take actions based on provided notifications and feedback
 * provide messages about errors, successes, or imminent time limits that are about to expire
 * ensure that notifications messages are easy to understand and can be distinguished from any other component
 * provide clear indications to developers about notifications priority, styling, and placement 
