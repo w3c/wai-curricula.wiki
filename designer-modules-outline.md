@@ -21,11 +21,12 @@ Students should be able to:
 * create designs that allow for multiple navigational mechanisms, such as search boxes, breadcrumb trails, or sitemaps and provide developers with the necessary indications about their markup and functionality
 * create designs that allow users to bypass blocks of content and provide developers with the necessary indications about their placement, styling, and functionality
 * create designs that allow to present contents in a meaningful sequence, for example when accessing content using assistive technologies that rely on reading order or using devices that rely on sequential focus  order
+* create designs that allow for mechanisms to start and stop any animations present on a page, such as carousels
 * create designs that allow for clear and distinguishable focus indicators
+* create designs that allow users to operate navigational mechanisms using the keyboard and other multiple input devices
 * ensure that page titles identify the purpose and intent of web pages
 * ensure link texts help users to identify the links purpose
 * create designs using labels that allow to identify page sections, links, and other interactive components such as form fields
-* create designs that allow users to operate navigational mechanisms using the keyboard and other multiple input devices
 * ensure that web pages and passages of text have appropriate markup to convey their language
 
 ## [Draft] Module 3: Responsive Design
@@ -33,14 +34,15 @@ Students should be able to:
 Students should be able to:
 
 * create designs that allow text resizing up to 200%
-* create designs that allow to change device view and orientation 1.3.4
+* create designs that allow to change device view and orientation
 * ensure meaningful sequence is preserved when accessing content from different viewport sizes or different devices
+* ensure test targets
 
 ## [Draft] Module 4: Image and Media Alternatives
 
 Students should be able to:
 
-* explain how people with disabilities rely on alternatives for images and multimedia content to obtain information contained in images and multimedia
+* explain how people with disabilities rely on alternatives for images and multimedia content to access information contained in images and multimedia
 * identify and define different types of images from an accessibility perspective, such as informative, textual, decorative, functional, and complex images
 * describe the different types of multimedia content (for example audio or video content), and relate each of them to the user needs of different people with disabilities
 * provide appropriate text alternatives for images included in the design phase, such as logos or graphical components
@@ -52,16 +54,24 @@ Students should be able to:
 
 Students should be able to:
 
-* demonstrate how people with disabilities rely on instructions and associations to understand and interact with components, such as tables or forms
+* demonstrate how people with disabilities rely on instructions and associations to understand and interact with web components, such as tables or forms
 * provide clear and distinctive labels for different components
 * determine when labels need to be revealed only on hover or focus but need to be permanently available for assistive technologies
 * provide overall instructions to help users understand the purpose of components such as complex tables or forms
 * provide specific instructions for components in a way that they are supported by assistive technologies and adaptive strategies
 * provide clear instructions about the current step and about the total number of steps involved on a transaction, such as a multi-step form
 * provide clear instructions about existing time limits, and ensure mechanisms to stop and extend time limits
-* provide notifications and feedback about errors, successes, or any other messages related to form submission, and provide clear indications to developers about their priority, styling, and placement 
 
-## [Draft] Module 6: Widgets and Interaction
+## [Draft] Module 6: Notifications and Feedback
+
+Students should be able to:
+
+* provide messages about errors, successes, or imminent time limits that are about to expire
+* ensure that notifications messages are easy to understand and can be distinguished from any other component
+* provide overall 
+* provide clear indications to developers about notifications priority, styling, and placement 
+
+## [Draft] Module 7: Widgets and Interaction
 
 Students should be able to:
 
