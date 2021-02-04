@@ -27,7 +27,7 @@ See current preview at [https://wai-curricula.netlify.app/curricula/developer-mo
 ** Changed "guide" to "supervise". <br>Rationale: better align wording with the purpose of these ideas.
 * Reordered teaching resources for all modules -- most relevant at the top, repeated ones at the end.
 
-==== Curricula Overview Page (survey coming soon) ====
+==== Curricula Overview Page ====
 
 * General pass to tighten and tersify.
 * Changed titles to better communicate contents in each of the sections: Now we have:
