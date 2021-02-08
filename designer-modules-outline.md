@@ -59,7 +59,7 @@ Students should be able to:
 * determine when labels need to be revealed only on hover or focus but need to be permanently available for assistive technologies
 * provide overall instructions to help users understand the purpose of components such as complex tables or forms
 * provide additional instructions that may be required by some components, such as table descriptions or additional form instructions in a way that they are supported by assistive technologies and adaptive strategies
-* provide clear instructions about the current step and about the total number of steps involved on a transaction, such as a multi-step form
+* provide clear instructions about the current step and about the total number of steps involved in a transaction, such as a multi-step form
 
 ## [Draft] Module 6: Notifications and Feedback
 
