@@ -31,7 +31,7 @@ See current preview at [https://wai-curricula.netlify.app/curricula/developer-mo
 
 * General pass to tighten and tersify.
 * Changed titles to better communicate contents in each of the sections: Now we have:
-** "Using these Curricula" (previously "Overview")
+** "Using the Curricula" (previously "Overview")
 ** "Contents"
 ** "Structure and Terminology"
 ** "Essentials for Teaching Accessibility" (previously "Tips")
