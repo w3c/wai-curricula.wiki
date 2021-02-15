@@ -81,7 +81,7 @@ Students should be able to:
 * create designs for custom widgets that support interaction using multiple input devices, such as keyboard, and provide the necessary indications to developers about specific keyboard interactions that custom widgets may require
 * define custom interaction patterns, such as where to place focus when a dialog is open or closed, and what the focus management should be within those dialogs
 * define mechanisms that allow users to obtain information about custom interaction patterns, such as keyboard shortcuts for applications and expected behavior of custom widgets
-* describe related requirements for developers to create designs using native HTML elements to the extent possible and describe their benefits in relation to non-native elements
+* identify related requirements for developers to create designs using native HTML elements to the extent possible and describe their benefits in relation to non-native elements
 * identify related requirements for developers to ensure that states and properties of custom widgets such as expanded, collapsed, visible, or hidden are distinguishable both visually and programmatically
 
 ### [Draft] Module 7: Accessibility in User Research
