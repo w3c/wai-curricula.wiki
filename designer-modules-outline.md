@@ -29,7 +29,7 @@ Students should be able to:
 Students should be able to:
 
 * explain strategies that people with disabilities use to navigate and interact with web pages
-* create designs that allow for multiple navigational mechanisms, such as search boxes, breadcrumb trails, and sitemaps
+* create designs that allow for multiple navigational mechanisms, such as menus, search boxes, breadcrumb trails, and sitemaps
 * create designs that allow users to bypass blocks of content
 * create designs that allow for mechanisms to start and stop any animations present on a page, such as carousels
 * ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
