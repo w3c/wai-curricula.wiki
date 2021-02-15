@@ -85,8 +85,8 @@ Students should be able to:
 
 Students should be able to:
 
-* describe how involving users with disabilities in the development process can lead to overall improved usability for everybody, including people without disabilities
-* ensure people with disabilities are included in design methodologies and techniques, for example in use cases, user analysis, personas, and scenarios
+* describe how involving users with disabilities in the design and development process can lead to overall improved usability for everybody, including people without disabilities
+* ensure people with disabilities are included in design methodologies and techniques, for example in use cases, user analysis, personas, scenarios, and usability testing
 * identify different groups of people with disabilities and explain strategies they use to interact with the Web
 * ensure that collected user input in user research includes different groups of users with disabilities and various levels of experience using the Web
 * ensure common research practice and ethical considerations, such as informed consent, are observed when working with people with disabilities
