@@ -35,7 +35,7 @@ Students should be able to:
 * ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
 * create designs that allow text resizing up to 200% without loss of content and functionality
 * create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
-* ensure interaction do not rely solely on multipoint or path-based gestures, such as swipe or pinch
+* ensure interactions do not rely solely on multipoint or path-based gestures, such as swipe or pinch
 * ensure that mechanisms to undo or abort an action carried out with pointer operations are always available
 * identify related requirements for developers to ensure that navigational mechanisms are operable using the keyboard and other input devices
 
