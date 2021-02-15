@@ -1,5 +1,17 @@
 These page provides a schedule of previous, current, and future work on the WAI Curricula as well as changelogs when appropriate.
 
+== Designer Modules ==
+
+=== Schedule ===
+
+* End of February -- agreed on overall structure (modules coverage and learning outcomes for module).
+* Mid-March: Flesh out first 2-3 modules and send them for TF review.
+* End of March -- flesh out remaining modules and send for TF review.
+* End of April -- feedback from TF in all modules and send complete first draft to EOWG.
+* End of May -- final draft for thorough review.
+* June -- polishing of whole curricula and final approval.
+* July -- approval to publish and publication of resource.
+
 == Developer Modules ==
 
 [https://wai-curricula.netlify.app/curricula/developer-modules/ Developer Modules] as agreed in [https://www.w3.org/2002/09/wbs/35532/EOWGweek2019-13-12/results#xq4 Weekly Survey for December 13].
