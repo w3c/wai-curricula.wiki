@@ -14,7 +14,7 @@ Students should be able to:
 * ensure flashing content is below the general flash and red flash thresholds, or that there is no content that flashes more than three times in a second
 * describe related requirements for interaction designers to ensure additional mechanisms apart from color alone to convey information, such as labels and icons
 
-### [Draft] Module 2: Layout and Spacing
+## [Draft] Module 2: Layout and Spacing
 
 Students should be able to:
 
@@ -36,7 +36,7 @@ Students should be able to:
 * create designs that allow text resizing up to 200% without loss of content and functionality
 * create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
 * ensure interaction do not rely solely on multipoint or path-based gestures, such as swipe or pinch
-* ensure mechanisms to undo or abort an action carried out with pointer operations are always available
+* ensure that mechanisms to undo or abort an action carried out with pointer operations are always available
 * identify related requirements for developers to ensure that navigational mechanisms are operable using the keyboard and other input devices
 
 ## [Draft] Module 4: Alternatives and Descriptions
@@ -84,7 +84,7 @@ Students should be able to:
 * identify related requirements for developers to create designs using native HTML elements to the extent possible and describe their benefits in relation to non-native elements
 * identify related requirements for developers to ensure that states and properties of custom widgets such as expanded, collapsed, visible, or hidden are distinguishable both visually and programmatically
 
-### [Draft] Module 7: Accessibility in User Research
+## [Draft] Module 7: Accessibility in User Research
 
 Students should be able to:
 
