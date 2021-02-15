@@ -40,6 +40,7 @@
 #### Module 6: Custom Widgets
 
 * In topic "States and Properties", "Teaching Ideas for Topic", second bullet: changed ref from "Global state and properties" to "Global states and properties"
+* In topic "States and Properties", "Teaching Ideas for Topic" second last bullet: changed "relationship" to "relationships"
 
 #### Module 7: Rich Applications
 
