@@ -11,6 +11,7 @@ Students should be able to:
 * create designs that allow to distinguish text from links and buttons using distinguishable color and styling techniques
 * create designs that allow for clear and distinguishable focus indicators, for example using surrounding lines, background color, and highlighting
 * ensure that different page regions are conveyed using distinguishable styles
+* ensure flashing content is below the general flash and red flash thresholds, or that there is no content that flashes more than three times in a second
 * describe related requirements for interaction designers to ensure additional mechanisms apart from color alone to convey information, such as labels and icons
 
 ### [Draft] Module 2: Layout and Spacing
@@ -34,6 +35,8 @@ Students should be able to:
 * ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
 * create designs that allow text resizing up to 200% without loss of content and functionality
 * create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
+* ensure interaction do not rely solely on multipoint or path-based gestures, such as swipe or pinch
+* ensure mechanisms to undo or abort an action carried out with pointer operations are always available
 * identify related requirements for developers to ensure that navigational mechanisms are operable using the keyboard and other input devices
 
 ## [Draft] Module 4: Alternatives and Descriptions
