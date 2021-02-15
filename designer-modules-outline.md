@@ -2,7 +2,7 @@
 
 This is an outline for the designer modules. It contains proposals for module titles and learning outcomes at a module level.
 
-## [Draft] Module 1: Colors andStyles
+## [Draft] Module 1: Colors and Styles
 
 Students should be able to:
 
