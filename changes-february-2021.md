@@ -37,6 +37,10 @@
 
 * In topic "Form Instructions", "Learning Outcomes for Topic", third bullet: changed "in such a way" to "so" "... so that they are clearly presented to all users ..."
 
+#### Module 6: Custom Widgets
+
+* In topic "States and Properties", "Teaching Ideas for Topic", second bullet: changed ref from "Global state and properties" to "Global states and properties"
+
 #### Module 7: Rich Applications
 
 * In topic "Structure and Semantics", "Learning Outcomes for Topic", fourth bullet: changed "also" to "including". "including when content is added, removed, hidden, and displayed"
