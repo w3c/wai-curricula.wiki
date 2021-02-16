@@ -1,3 +1,9 @@
+## February 16 2021
+
+### Overview Page
+
+* In "Using the Curricula", first bullet: changed "teaching computer science students about accessibility" to "teaching accessibility to computer science students"
+
 ## February 10 2021
 
 ### Developer Modules
