@@ -12,7 +12,7 @@ Students should be able to:
 * create designs that allow for clear and distinguishable focus indicators, for example using surrounding lines, background color, and highlighting
 * ensure that different page regions are conveyed using distinguishable styles
 * ensure flashing content is below the general flash and red flash thresholds, or that there is no content that flashes more than three times in a second
-* describe related requirements for interaction designers to ensure additional mechanisms apart from color alone to convey information, such as labels and icons
+* ensure additional mechanisms are available apart from color alone to convey information, such as labels and icons
 
 ## [Draft] Module 2: Layout and Spacing
 
@@ -23,6 +23,9 @@ Students should be able to:
 * ensure page regions are placed where expected depending on their type and function, for example, page headers  at the top and page footers at the bottom
 * ensure white space and proximity help users determine the relations between different page regions and contents
 * ensure test target sizes that are at least 44 by 44 CSS pixels
+* ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
+* create designs that allow text resizing up to 200% without loss of content and functionality
+* create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
 
 ## [Draft] Module 3: Navigation and Interaction
 
@@ -32,9 +35,6 @@ Students should be able to:
 * create designs that allow for multiple navigational mechanisms, such as menus, search boxes, breadcrumb trails, and sitemaps
 * create designs that allow users to bypass blocks of content
 * create designs that allow for mechanisms to start and stop any animations present on a page, such as carousels
-* ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
-* create designs that allow text resizing up to 200% without loss of content and functionality
-* create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
 * ensure interactions do not rely solely on multipoint or path-based gestures, such as swipe or pinch
 * ensure that mechanisms to undo or abort an action carried out with pointer operations are always available
 * identify related requirements for developers to ensure that navigational mechanisms are operable using the keyboard and other input devices
