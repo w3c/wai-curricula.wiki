@@ -1,5 +1,8 @@
 ## February 16 2021
 
+Preview:
+https://wai-curricula.netlify.app/curricula/
+
 ### Overview Page
 
 * In "Using the Curricula", first bullet: changed "teaching computer science students about accessibility" to "teaching accessibility to computer science students"
