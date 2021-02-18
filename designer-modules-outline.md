@@ -2,7 +2,18 @@
 
 This is an outline for the designer modules. It contains proposals for module titles and learning outcomes at a module level.
 
-## [Draft] Module 1: Colors and Styles
+## [Draft] Module 1: Accessibility in User Research
+
+Students should be able to:
+
+* describe how involving users with disabilities early and throughout in the design and development process can lead to overall improved usability for everybody, including people without disabilities
+* ensure people with disabilities are included in design methodologies and techniques, for example in use cases, user analysis, personas, scenarios, and usability testing
+* identify different groups of people with disabilities and explain strategies they use to interact with the Web
+* ensure that collected user input in user research includes different groups of users with disabilities and various levels of experience using the Web
+* ensure common research practice and ethical considerations, such as informed consent, are observed when working with people with disabilities
+* ensure people with disabilities who participate in user research always understand the purpose of the research, and are aware of their right to opt out at any time
+
+## [Draft] Module 2: Colors and Styles
 
 Students should be able to:
 
@@ -14,20 +25,22 @@ Students should be able to:
 * ensure flashing content is below the general flash and red flash thresholds, or that there is no content that flashes more than three times in a second
 * ensure additional mechanisms are available apart from color alone to convey information, such as labels and icons
 
-## [Draft] Module 2: Layout and Spacing
+## [Draft] Module 3: Layout and Spacing
 
 Students should be able to:
 
 * explain how people with disabilities rely on layout and spacing to orient themselves in web pages and applications
 * ensure distinguishable styles are used to identify different components, such as text, links, buttons, or form elements
 * ensure page regions are placed where expected depending on their type and function, for example, page headers  at the top and page footers at the bottom
+* ensure headings describe the topic of the section they entitle 
+* ensure heading levels convey the overall structure of the page
 * ensure white space and proximity help users determine the relations between different page regions and contents
 * ensure test target sizes that are at least 44 by 44 CSS pixels
 * ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
 * create designs that allow text resizing up to 200% without loss of content and functionality
 * create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
 
-## [Draft] Module 3: Navigation and Interaction
+## [Draft] Module 4: Navigation and Interaction
 
 Students should be able to:
 
@@ -39,7 +52,7 @@ Students should be able to:
 * ensure that mechanisms to undo or abort an action carried out with pointer operations are always available
 * identify related requirements for developers to ensure that navigational mechanisms are operable using the keyboard and other input devices
 
-## [Draft] Module 4: Alternatives and Descriptions
+## [Draft] Module 5: Alternatives and Descriptions
 
 Students should be able to:
 
@@ -54,7 +67,7 @@ Students should be able to:
 * identify related requirements for developers to ensure that table header cells are programmatically associated to their corresponding data cells
 * identify related requirements for developers to ensure alternatives and descriptions are programmatically associated to their corresponding component
 
-## [Draft] Module 5: Labels, Instructions, and Feedback
+## [Draft] Module 6: Labels, Instructions, and Feedback
 
 Students should be able to:
 
@@ -63,6 +76,7 @@ Students should be able to:
 * provide overall instructions to help users understand and interact with forms and widgets, such as:
   * allowed data formats
   * required and optional input
+  * explanations of whaat will happen when a change in a form control results in a change of context
   * ways to stop and resume sessions
 * provide overall instructions about existing time limits in a form and provide specific feedback when such time limits are about to expire
 * provide clear instructions about the current step and about the total number of steps involved in a transaction, such as a multi-step form
@@ -71,7 +85,7 @@ Students should be able to:
 * provide clear warnings about imminent time limits,, and ensure mechanisms are available to stop and extend time limits
 * identify related requirements for developers to ensure that labels, instructions, and feedback can be programmatically associated with their corresponding control or component
 
-## [Draft] Module 6: Widgets and Interaction
+## [Draft] Module 7: Widgets and Interaction
 
 Students should be able to:
 
@@ -83,14 +97,3 @@ Students should be able to:
 * define mechanisms that allow users to obtain information about custom interaction patterns, such as keyboard shortcuts for applications and expected behavior of custom widgets
 * identify related requirements for developers to create designs using native HTML elements to the extent possible and describe their benefits in relation to non-native elements
 * identify related requirements for developers to ensure that states and properties of custom widgets such as expanded, collapsed, visible, or hidden are distinguishable both visually and programmatically
-
-## [Draft] Module 7: Accessibility in User Research
-
-Students should be able to:
-
-* describe how involving users with disabilities early and throughout in the design and development process can lead to overall improved usability for everybody, including people without disabilities
-* ensure people with disabilities are included in design methodologies and techniques, for example in use cases, user analysis, personas, scenarios, and usability testing
-* identify different groups of people with disabilities and explain strategies they use to interact with the Web
-* ensure that collected user input in user research includes different groups of users with disabilities and various levels of experience using the Web
-* ensure common research practice and ethical considerations, such as informed consent, are observed when working with people with disabilities
-* ensure people with disabilities who participate in user research always understand the purpose of the research, and are aware of their right to opt out at any time
