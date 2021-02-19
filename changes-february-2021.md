@@ -3,6 +3,14 @@
 Preview:
 https://wai-curricula.netlify.app/curricula/
 
+## February 18 2021
+
+### Overview Page
+
+* Minor adjustments for curricula modules table for better processing with screen readers.
+
+## February 16 2021
+
 ### Overview Page
 
 * In "Using the Curricula", first bullet: changed "teaching computer science students about accessibility" to "teaching accessibility to computer science students"
