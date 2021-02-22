@@ -1,5 +1,3 @@
-## February 16 2021
-
 Preview:
 https://wai-curricula.netlify.app/curricula/
 
