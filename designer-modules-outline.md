@@ -35,7 +35,7 @@ Students should be able to:
 * ensure white space and proximity help users determine the relations between different page regions and contents
 * ensure test target sizes that are at least 44 by 44 CSS pixels
 * ensure meaningful sequence is preserved when  using different viewport sizes or different devices to access content
-* create designs that allow to preserve content and functionality when line hight as well as spacing between paragraphs, words, and letters are modified by the user
+* create designs that allow to preserve content and functionality when line height as well as spacing between paragraphs, words, and letters are modified by the user
 * create designs that allow text resizing up to 200% without loss of content and functionality
 * create designs that do not restrict the content view and operation to a single display orientation, such as portrait or landscape
 
