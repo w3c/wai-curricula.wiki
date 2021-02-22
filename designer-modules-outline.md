@@ -87,7 +87,7 @@ Students should be able to:
 * ensure that notification messages are easy to understand and can be distinguished from any other component
 * provide clear warnings about imminent time limits,, and ensure mechanisms are available to stop and extend time limits
 * provide suggestions for error correction when they are known
-* create designs that allow for mechanisms to reverse, check, and confirm submissions in legal or financial transactions occurs
+* create designs that allow for mechanisms to reverse, check, and confirm submissions in legal or financial transactions
 * identify related requirements for developers to ensure that labels, instructions, and feedback can be programmatically associated with their corresponding control or component
 
 ## [Draft] Module 7: Labels and Widgets
