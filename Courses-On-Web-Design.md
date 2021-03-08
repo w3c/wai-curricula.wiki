@@ -9,4 +9,4 @@ This page contains a list of courses on web design and web development. The page
 ## Courses Specifically on Accessibility
 
 * [An Introduction to Accessibility and Inclusive Design](https://www.coursera.org/learn/accessibility)
-    Provides an introduction to accessibility and relates accessibility inclusive design principles. May be good to have a closer look, as our curricula now focuses more on user research and requirements. Some notions of inclusive design might be good to include.
+  Provides an introduction to accessibility and relates accessibility to inclusive design principles. It may be good to have a closer look, as our curricula now focuses more on user research and requirements. Some notions of inclusive design might be good to include.
