@@ -22,11 +22,11 @@ It has been in general difficult to find courses addressing web designers only. 
 This section outlines some terms that are relevant in the design courses. It also explains how they are being used (or how they could be used) in the  designer modules.
 
 * [**Informational Design**](https://en.wikipedia.org/wiki/Information_design) -- This is currently used for the title of module 5. Originally attached to graphical information, but then spread to cover how information should be presented and how to make users understand it both visually and conceptually. This seems to be a much broader concept than our current use, so it might create confusion. I will change to "information perception".
-* **Color**: not as prominent as we have it now in our curricula. I think in overall design courses color is more attached to creativity than to requirements, as it is in accessibility.
+* **Color** -- not as prominent as we have it now in our curricula. I think in overall design courses color is more attached to creativity than to requirements, as it is in accessibility.
 * [**Information Architecture**](https://en.wikipedia.org/wiki/Information_architecture)  -- Researched about the Big versus Little IA by Andrew Dillon. Still a much broader concept covering much more than what we cover in our current module 5.
 * [**Animation**](https://en.wikipedia.org/wiki/Animation) -- Currently our use of it is attached to WCAG2 SC 2.3.3	Animation from Interactions. this is a much broader concept and current use could be misleading.
-* **[Prototype](https://en.wikipedia.org/wiki/Prototype)** -- A prototype is an early sample, model, or release of a product built to test a concept or process. Currently used in module 2 "Wireframes and Prototypes".
-* **[Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)** -- Visual guide that represents the skeletal framework of a website. Currently sued in module 2 "Wireframes and prototypes".
-* **3D renderings**
-* **minimum viable products** -- 
-* [**Typography**](https://en.wikipedia.org/wiki/Typography) --
+* [**Prototype**](https://en.wikipedia.org/wiki/Prototype) -- A prototype is an early sample, model, or release of a product built to test a concept or process. Currently used in module 2 "Wireframes and Prototypes".
+* [**Wireframe**](https://en.wikipedia.org/wiki/Website_wireframe) -- Visual guide that represents the skeletal framework of a website. Currently sued in module 2 "Wireframes and prototypes".
+* **3D renderings** -- Beyond scope.
+* **minimum viable products** --  Beyond scope.
+* [**Typography**](https://en.wikipedia.org/wiki/Typography) -- Beyond scope.
