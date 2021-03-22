@@ -9,7 +9,7 @@ It has been in general difficult to find courses addressing web designers only. 
 * [Designing the User Experience](https://www.edx.org/course/designing-the-user-experience) -- Mainly focused on user experience. Good to explore some concepts like personas, story mapping, and prototyping.
 * [Master Digital Product Design](https://www.udemy.com/course/master-digital-product-design-ux-research-ui-design/) -- Provides a walk-through for all the different phases in product design. Also, it provides a background on design history.
 * [Complete Mobile and Web Designer in 2021](https://www.udemy.com/course/complete-web-designer-mobile-designer-zero-to-mastery/) -- Addresses designers and developers. Most of the courses that I have found are like this one, and their rationale is that the industry highly demands these two profiles in combination.
-* [Information Visualization](https://www.interaction-design.org/courses/information-visualization-infovis) -- Specifically focused on different ways of visual perception of information. I am thinking of basing on these premises and on extending our current "Informational Design" to "Information and Human Perception" (not just visually, but auditory and cognitive).
+* [Information Visualization](https://www.interaction-design.org/courses/information-visualization-infovis) -- Specifically focused on different ways of visual perception of information. I am thinking of basing on these premises and on extending our current "Informational Design" to "Information and Perception" (not just visually, but auditory and cognitive).
 * [The practical guide to usability](https://www.interaction-design.org/courses/the-practical-guide-to-usability) -- Mainly focused in usability applied to user interface design.
 
 ## Courses Specifically on Accessibility
@@ -21,12 +21,12 @@ It has been in general difficult to find courses addressing web designers only. 
 
 This section outlines some terms that are relevant in the design courses. It also explains how they are being used (or how they could be used) in the  designer modules.
 
-* [**Informational Design**](https://en.wikipedia.org/wiki/Information_design) -- This is currently used for the title of module 5. Originally attached to graphical information, but then spread to cover how information should be presented and how to make users understand it both visually and conceptually. This seems to be a much broader concept, so I will change to "information perception".
+* [**Informational Design**](https://en.wikipedia.org/wiki/Information_design) -- This is currently used for the title of module 5. Originally attached to graphical information, but then spread to cover how information should be presented and how to make users understand it both visually and conceptually. This seems to be a much broader concept than our current use, so it might create confusion. I will change to "information perception".
 * **Color**: not as prominent as we have it now in our curricula. I think in overall design courses color is more attached to creativity than to requirements, as it is in accessibility.
-* [**Information Architecture**](https://en.wikipedia.org/wiki/Information_architecture)  -- Researched about the Big versus Little IA by Andrew Dillon.
+* [**Information Architecture**](https://en.wikipedia.org/wiki/Information_architecture)  -- Researched about the Big versus Little IA by Andrew Dillon. Still a much broader concept covering much more than what we cover in our current module 5.
 * [**Animation**](https://en.wikipedia.org/wiki/Animation) -- Currently our use of it is attached to WCAG2 SC 2.3.3	Animation from Interactions. this is a much broader concept and current use could be misleading.
-* **Prototyping** -- Currently not used.
-* **Wireframes**
+* **[Prototype](https://en.wikipedia.org/wiki/Prototype)** -- A prototype is an early sample, model, or release of a product built to test a concept or process. Currently used in module 2 "Wireframes and Prototypes".
+* **[Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)** -- Visual guide that represents the skeletal framework of a website. Currently sued in module 2 "Wireframes and prototypes".
 * **3D renderings**
 * **minimum viable products** -- 
 * [**Typography**](https://en.wikipedia.org/wiki/Typography) --
