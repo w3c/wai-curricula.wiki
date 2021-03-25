@@ -6,6 +6,8 @@ It has been in general difficult to find courses addressing web designers only. 
 
 ## General Courses
 
+* [UX and Web Design Master Course](https://www.udemy.com/course/ux-web-design-master-course-strategy-design-development/)
+* **Program** [UI&UX Design](https://www.coursera.org/specializations/ui-ux-design)
 * [Designing the User Experience](https://www.edx.org/course/designing-the-user-experience) -- Mainly focused on user experience. Good to explore some concepts like personas, story mapping, and prototyping.
 * [Master Digital Product Design](https://www.udemy.com/course/master-digital-product-design-ux-research-ui-design/) -- Provides a walk-through for all the different phases in product design. Also, it provides a background on design history.
 * [Complete Mobile and Web Designer in 2021](https://www.udemy.com/course/complete-web-designer-mobile-designer-zero-to-mastery/) -- Addresses designers and developers. Most of the courses that I have found are like this one, and their rationale is that the industry highly demands these two profiles in combination.
