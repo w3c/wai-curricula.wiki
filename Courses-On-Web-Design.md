@@ -13,11 +13,12 @@ It has been in general difficult to find courses addressing web designers only. 
 * [Complete Mobile and Web Designer in 2021](https://www.udemy.com/course/complete-web-designer-mobile-designer-zero-to-mastery/) -- Addresses designers and developers. Most of the courses that I have found are like this one, and their rationale is that the industry highly demands these two profiles in combination.
 * [Information Visualization](https://www.interaction-design.org/courses/information-visualization-infovis) -- Specifically focused on different ways of visual perception of information. I am thinking of basing on these premises and on extending our current "Informational Design" to "Information and Perception" (not just visually, but auditory and cognitive).
 * [The practical guide to usability](https://www.interaction-design.org/courses/the-practical-guide-to-usability) -- Mainly focused in usability applied to user interface design.
+* Professional Diploma in UX Design, UXDesign Institute - [What You'll Learn (outline)](https://www.uxdesigninstitute.com/us/courses/ux-design#enrol-now-button) includes: ... Structure and navigation ; Interactions ... _(added 28 Jul by Shawn)_
 
 ## Visual Design Courses
+* [Visual Design for Web Designers, UI Designers & Developers](https://www.udemy.com/course/graphic-design-for-web-designers-ui-designers-developers/) course outline is: Using Line, Shapes, Colors and Typeface ; Block Design Technique ; Scale of Importance ; Using Contrast in Design ; Proximity in Design ; Alignment in Design _(added 28 Jul by Shawn)_
 * [Visual Design, OLI](https://oli.cmu.edu/courses/visual-design-open-free/) course outline (link in left/secondary nav) is: Visual Hierarchy: Type, Spacing ; Legibility & Readability; Page Layout _(added 28 Jul by Shawn)_
 * Professional Certificate in Visual Design, UXDesign Institute - [What You'll Learn (outline)](https://www.uxdesigninstitute.com/us/courses/visual-design#enrol-now-button) _(added 28 Jul by Shawn)_
-* [Visual Design for Web Designers, UI Designers & Developers](https://www.udemy.com/course/graphic-design-for-web-designers-ui-designers-developers/) course outline is: Using Line, Shapes, Colors and Typeface ; Block Design Technique ; Scale of Importance ; Using Contrast in Design ; Proximity in Design ; Alignment in Design _(added 28 Jul by Shawn)_
 
 ## Courses Specifically on Accessibility
 
