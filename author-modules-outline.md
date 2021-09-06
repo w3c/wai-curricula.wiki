@@ -4,7 +4,7 @@ The below is an outline for the future author modules curriculum.
 
 ## Module 1: Content Structure
 
-## Learning Outcomes for Module
+### Learning Outcomes for Module
 
 Students should be able to:
 
@@ -16,7 +16,7 @@ Students should be able to:
 
 ## Module 2: Orientation and Cues
 
-## Learning Outcomes for Module
+### Learning Outcomes for Module
 
 Students should be able to:
 
@@ -29,7 +29,7 @@ Students should be able to:
 
 ## Module 3: Text Alternatives
 
-## Learning Outcomes for Module
+### Learning Outcomes for Module
 
 Students should be able to:
 
@@ -49,9 +49,9 @@ Students should be able to:
 * create video content that can be  understood without hearing the audio
 * include sign language for video and audio content for users whose native language is sign language
 
-### Module 5: Forms and Instructions
+## Module 5: Forms and Instructions
 
-## Learning Outcomes for Module
+### Learning Outcomes for Module
 
 Students should be able to:
 
