@@ -4,13 +4,13 @@ These page provides a schedule of previous, current, and future work on the WAI 
 
 === Schedule ===
 
-* End of February -- agreed on overall structure (modules coverage and learning outcomes for module).
-* Mid-March: Flesh out first 2-3 modules and send them for TF review.
-* End of March -- flesh out remaining modules and send for TF review.
-* End-June -- Sent first complete draft to TF Starfish Review (rest of EOWG welcome)
-* August -- final draft for thorough review.
-* September -- polishing of whole curricula and final approval.
-* October -- approval to publish and publication of resource.
+* Late February -- agreed on overall structure (modules coverage and learning outcomes for module).
+* Mid March: Flesh out first 2-3 modules and send them for TF review.
+* Late March -- flesh out remaining modules and send for TF review.
+* Late June -- Sent first complete draft to TF Starfish Review (rest of EOWG welcome)
+* Mid October -- final draft for thorough review.
+* November -- polishing of whole curriculum and final approval.
+* December -- approval to publish and publication of resource.
 
 == Developer Modules ==
 
