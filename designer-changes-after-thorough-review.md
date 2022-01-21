@@ -8,8 +8,10 @@
 * Changed "voice interaction" and related occurrences to "speech interaction" for consistency with EOWG decision.
 * Changed apostrophe position -- "Designers' / developers'" -> "designer's / developer's" for clarity.
 * Changed "need to" to "must" when referring to a requirement for clarity in learning outcomes and ideas to assess knowledge.
-* Changed some occurrences of "define to "apply", "create", "describe", "design", "identify", and "select",to avoid ambiguity in learning outcomes and ideas to assess knowledge.
+* Changed some occurrences of "define to "apply", "create", "describe", "design", "identify", and "select",to avoid overuse of "define" in learning outcomes and ideas to assess knowledge.
 * Changed "visually and programmatically" to "visually and non-visually" for clarity.
+* Updated SCs in "Competencies" section.
+* Teaching ideas. Changed "Show examples of [...], for example" to 'Show examples of [...], including/such as" to avoid redundancy.
 * Ideas to assess knowledge. Changed "Students + verb" to "have students + verb" for consistency in sentence structure.
 
 ### Designer Modules Overview Page
@@ -104,8 +106,11 @@
   * Ideas to Assess Knowledge, first bullet. Added "for each" in "Ask students to provide a text alternative" to avoid ambiguity.  Removed "the image is attached to" to avoid complicated sentence structure.
 * Topic Informative Images
   * Removed learning outcomes "evaluate the issues associated to accessing information contained in informative images" to avoid redundancy.
-  * Teaching Ideas, first bullet. Rewritten second sentences to remove passive voice. "Explain that users who do not see the image need text alternatives to understand such information".
+  * Teaching Ideas, first bullet. Rewritten second sentence to remove passive voice. "Explain that users who do not see the image need text alternatives to understand such information".
+  * Teaching Ideas, second bullet. Added cross reference to Topic Color.
   * Teaching ideas, third bullet. Removed "beings". Now reads "humans" instead of "human beings".
+* Topic Complex Images
+  * Introduction, second paragraph Rewritten for clarity meaning. "Explain that designers must coordinate with different team members to specify the placement, operation, and functionality of complex images visually and through the provided alternatives".
 
 ### Module 6: Multimedia and Animations
 
@@ -133,5 +138,7 @@
   * Added example of non-standard use of form elements in introduction for clarity: "Explain standard versus non-standard uses of form elements (for example using read-only edit boxes when expecting text input) and how non-standard uses of form elements impacts accessibility".
 * Topic: Labels and Instructions.
   * Learning Outcomes for Topic, bullet. "Changes in context" changed to "major changes in the content" to clarify meaning.
+  * Teaching IDeas, third bullet. Rewritten for clarity. "Demonstrate the use of several methods to provide instructions for required form fields, including color as well as visual and non-visual instructions".
 * Topic Notifications
   * Introduction, first paragraph, second sentence. Rewritten in active voice for clarity.
+  * Teaching Ideas, fourth bullet. Rewritten first sentence for clarity. "Demonstrate how assistive technologies, including screen readers and voice assistants, process notifications".
