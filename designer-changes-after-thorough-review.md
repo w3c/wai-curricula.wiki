@@ -31,7 +31,7 @@
 * Topic Styles
   * Introduction. Added "text alignment". "Explain how people with disabilities rely on distinguishable and customizable style properties, such as font types, sizes, spacing, and text alignment to support readability."
   * Learning Outcomes, second bullet, fourth sub bullet. Added "text alignment".
-  * Teaching Ideas, third bullet. Added "Demonstrate the use of custom style properties to increase the contrast ratio in a web page, for example properties in user style sheets and functionality in operating systems. Explain that use of these tools affect how the page is viewed."
+  * Teaching Ideas, third bullet. Added "Demonstrate the use of custom style properties to increase the contrast ratio in a web page, for example properties in user style sheets and functionality in operating systems. Explain that use of these tools affects how the page is viewed."
   * Teaching Ideas, fourth bullet. Added idea on text alignment. "Show examples of text aligned to the left, to the right, and justified. Explain that it is difficult for some users to read justified text due to the uneven spacing created by the justification. Therefore, text should align to only one side where possible to enhance readability."
   * Ideas to Assess Knowledge. Added mentions to text alignment.
 * Topic Orientation Cues
@@ -51,9 +51,10 @@
   * Learning outcomes, first bullet, last sub bullet. Added "paragraphs, lists, and other structures to convey content meaning".
   * Learning outcomes, second bullet. Removed "representation" to avoid redundancy.
   * Learning outcomes, second bullet. Grouped the fourth bullets under "define the presentation of [...]" for better readability.
+  * Teaching Ideas, first bullet. Changed first sentence to "Discuss different types of page regions, including header, navigation, main, and footer. to clarify scope"
   * Teaching Ideas, second bullet. Added references to sections, paragraphs, and lists to broaden scope. "For example, by using headings with their corresponding rank levels to indicate the different parts, as well as sections, paragraphs, and lists to convey content meaning."
   * Teaching Ideas, third bullet: Changed "textual information" to "text" for clarity.
-  * Ideas to Assess Knowledge, first bullet. Added mentions to "paragraphs, lists, and other structures" to clarify scope.
+  * Ideas to Assess Knowledge, first bullet. Added mentions to "paragraphs, lists, and other structures" to clarify scope. Changed "to more easily navigate and understand" to "to make content easier to navigate and understand"
   * Ideas to assess knowledge, second bullet. Changed the order from "data cells and header cells" to "header cells and data cells" in the two occurrences of the phrase for consistency with the previous iterations.
 * Topic: "Naming and Grouping".
   * Introduction. Changed to: "Discuss the use of labels, instructions, and graphical representations to help people understand the purpose and functionality of user interface components" for clarity.
@@ -65,6 +66,7 @@
 
 ### Module 3: Navigation Design
 
+* Learning outcomes for module, fifth bullet. Changed "Interaction" to "Interactions"
 * Topic: "Menus".
   * Changed "Teaching Ideas" to "Teaching Ideas for Topic" for consistency with the rest of the resource.
   * Teaching ideas, third bullet. Changed "menu items large text" to "menu items with large text" for clarity.
@@ -91,9 +93,10 @@
   * Learning outcomes, first bullet, fifth and sixth sub bullets" Changed "specific" to "additional" for clarity.
   * Learning Outcomes, second bullet. Changed "when it is necessary to provide additional keyboard shortcuts" to "when additional keyboard shortcuts are necessary" to make sentence easier to understand.
   * Learning Outcomes, fifth bullet. Changed "avoid conflicts" to "do not conflict" for clarity.
-  * Teaching ideas, second bullet. Changed "strategies to define custom keyboard shortcuts" to "strategies to include custom keyboard shortcuts" for clarity. Added inline reference to WAI-ARIA Authoring Practices [Developing a Keyboard INterface](https://www.w3.org/TR/wai-aria-practices-1.1/#keyboard/).
+  * Teaching ideas, second bullet. Changed "strategies to define custom keyboard shortcuts" to "strategies to include custom keyboard shortcuts" for clarity. Added inline reference to WAI-ARIA Authoring Practices [Developing a Keyboard Interface](https://www.w3.org/TR/wai-aria-practices-1.1/#keyboard/).
   * Ideas to Assess Knowledge, first bullet. Changed "commonly used keyboard shortcuts for operating systems []...]" to "the commonly used keyboard shortcuts in operating systems []...]"
-  * Ideas to Assess Knowledge, third bullet. Fixed grammar: input -> inputs.
+  * Ideas to Assess Knowledge, second bullet. Removed that only works with the mouse  to avoid inaccessible examples.
+  * Ideas to Assess Knowledge, third bullet. Fixed grammar: "input" -> "inputs".
 * Topic: Gestures and Motion
   * Teaching Idea, fourth bullet. Removed "for pointer" to avoid extra WCAG jargon.
 
@@ -101,7 +104,7 @@
 
 * Topic Functional Images
   * Introduction. Rewritten for clarity. "Functional images convey the purpose of a component. For example, search, print, and save functionality are often presented using icon imagery. Explain requirements related to color and contrast to help users distinguish these images from other components. Show examples of graphical links and buttons as well as logos. Discuss with students how they would describe each of those examples."
-  * Learning outcomes, first bullet, second sub bullet. Of -> for.
+  * Learning outcomes, first bullet, second sub bullet. "Of" -> "for".
   * Learning outcomes, fourth bullet. Removed "by".
   * Ideas to Assess Knowledge, first bullet. Added "for each" in "Ask students to provide a text alternative" to avoid ambiguity.  Removed "the image is attached to" to avoid complicated sentence structure.
 * Topic Informative Images
@@ -142,3 +145,5 @@
 * Topic Notifications
   * Introduction, first paragraph, second sentence. Rewritten in active voice for clarity.
   * Teaching Ideas, fourth bullet. Rewritten first sentence for clarity. "Demonstrate how assistive technologies, including screen readers and voice assistants, process notifications".
+
+  
