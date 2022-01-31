@@ -8,11 +8,17 @@ The below is an outline for the future author modules curriculum.
 
 Students should be able to:
 
-* explain how people with disabilities rely on content structure and overall semantics to understand and process content
+* explain how people with disabilities rely on titles, headings, paragraphs, lists, and other seemantic information to understand and process content
 * use descriptive and meaningful titles to identify pages
 * use headings to communicate content structure
-* use appropriate semantic structures, including headings, paragraphs, lists, quotes and others, to communicate structure provided visually
+* use appropriate semantic information, including headings, paragraphs, lists, quotes, and others, to communicate structure provided visually
 * use page markers to relate digital documents and printed pages where appropriate
+
+#### Topic Titles
+
+* important info first
+* current step in multi-step processes
+* title same as heading level one where possible
 
 ## Module 2: Orientation and Cues
 
@@ -20,11 +26,11 @@ Students should be able to:
 
 Students should be able to:
 
-* explain how people with disabilities rely on visual and textual cues, including text, color, and imagery, to understand and process content
+* explain how people with disabilities rely on visual and non-visual cues, including text, color, and imagery, to understand and process content
 * create content, images, and controls with sufficient color contrast
 * use combinations of color, imagery, and plain text to convey information
 * use visual cues to supplement information provided through text, for example diagrams to explain a multi-step process
-* use text cues to communicate information provided visually, for example words to indicate directions from a map route
+* use text cues to communicate information provided visually, for example text-based directions for a map route
 * use clear and distinguishable words to communicate the purpose of links, buttons, and other components that accept user input
 
 ## Module 3: Text Alternatives
@@ -33,12 +39,12 @@ Students should be able to:
 
 Students should be able to:
 
-* explain how people with disabilities rely on alternatives to images (including diagrams, charts, maps, and infographics) to understand information contained in such components
+* explain how people with disabilities rely on text alternatives to images (including diagrams, charts, maps, and infographics) to understand information
 * determine the purpose of images based on the overall context of the content
 * create accurate and understandable descriptions for images
 * create alternatives for charts, diagrams, maps, and other complex graphics included in the authoring phase
 
-## Module 4: Alternatives to Multimedia Content
+## Module 4: Multimedia
 
 ### Learning Outcomes for Module
 
@@ -49,7 +55,7 @@ Students should be able to:
 * create video content that can be  understood without hearing the audio
 * include sign language for video and audio content for users whose native language is sign language
 
-## Module 5: Forms and Instructions
+## Module 5: Instructions
 
 ### Learning Outcomes for Module
 
@@ -66,6 +72,8 @@ Students should be able to:
 # References
 
 Tried searching for
+
 - content author 
 - web content
 - write for the web
+

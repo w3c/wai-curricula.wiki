@@ -1,5 +1,53 @@
 # Curricula Designer Modules
 
+## Changes Requested in Approval to Publish Survey
+
+### Overall
+
+* Instructor Competencies -- "WCAG Success Criterion" -> "WCAG 2 Success Criterion".
+
+### Module 1: visual Design
+
+* Topic Color
+  * Teaching Ideas for Topic, third bullet. "Show examples of interfaces that convey information exclusively with differences in color,' -> "Show examples of interfaces that convey information exclusively through differences in color,".
+* Topic Orientation and Cues
+  * Introduction: "Explain how people with disabilities use visual and non-visual cues to orient on web pages and applications." -> "Explain how people with disabilities use visual and non-visual cues to orient themselves on web pages and applications."
+
+## Module 2; Information Design
+
+* Learning outcomes for module, seventh bullet: "evaluate the use of several methods to convey the information, including text, labels, instructions, semantics, and imagery" -> "evaluate the use of several methods to convey information, including text, labels, instructions, semantics, and imagery"
+* Topic Naming and Grouping.
+  * Changed "personal information, payment methods, and consent to legal conditions" to "personal information, payment methods, or consent to legal conditions" in Learning outcomes for topic, fourth bullet, and Teaching ideas for topic, fourth bullet.
+* Topic Tables
+  * Learning Outcomes for Topic, third bullet. Changed "its" to "their" in "evaluate the use of complex tables and select simpler ways to provide the information, for example [...]"
+
+### Module 3: Navigation Design
+
+* Topic: Menus
+  * Ideas to Assess Knowledge, third bullet "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the page location with respect to the entire website." -. "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the currently selected item."
+
+### Module 4: Interaction Design
+
+* Topic Keyboard Interactions
+  * Introduction, second paragraph. "providing the keyboard interactions" -> "providing keyboard interactions. Changed apostrophe position in "disrupt the users' expectations" -> "disrupt the user's expectations".
+* Topic gesture's and Motion
+  * Introduction: "Present approaches to using complex gestures appropriately in interaction design." -> "Present approaches to using complex gestures appropriately.
+
+### Module 5: Images and Graphics
+
+* Topic Functional Images
+  * Learning outcomeds for topic, first bullet, third sub bullet. "adjacent text inside components to understand its function" -> "adjacent text inside components to understand their function"
+  * Teaching Ideas for topic, third bullet. "Designer Module 1 Visual Design, Topic Color" -> "Designer Module 1: Visual Design, Topic Color"
+
+### Module 7: Forms Design
+
+* Topic Labels and Instructions
+  * Introduction: "Designer Module 2: Information Design, Topic: Naming and Grouping" -> "Designer Module 2: Information Design, Topic Naming and Grouping"
+* Topic: Errors
+  * Ideas to assess knowledge for topic, third bullet. "Suggestion for correction" -> "suggestions for correction".
+
+---
+
 ## Changes After Thorough Review
 
 ### Overall
