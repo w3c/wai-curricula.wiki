@@ -5,6 +5,11 @@
 ### Overall
 
 * Instructor Competencies -- "WCAG Success Criterion" -> "WCAG 2 Success Criterion".
+* "Check boxes" -> "checkboxes".
+
+### Overview Page
+
+* Added explanatory sentences for modules.
 
 ### Module 1: visual Design
 
@@ -33,12 +38,19 @@
     Changed apostrophe position in "disrupt the users' expectations" -> "disrupt the user's expectations".
 * Topic gesture's and Motion
   * Introduction. "Present approaches to using complex gestures appropriately in interaction design." -> "Present approaches to using complex gestures appropriately.
+  * "difficulty to perform" -> "difficulty performing".
 
 ### Module 5: Images and Graphics
 
 * Topic Functional Images
   * Learning outcomeds for topic, first bullet, third sub bullet. "adjacent text inside components to understand its function" -> "adjacent text inside components to understand their function"
+  * Teaching Ideas for topic, first bullet. Added "Emphasize that text alternatives must not include the component's role, for example "image", "link", or "button". The role will be announced by assistive technologies when conveyed programmatically in the implementation phase".
   * Teaching Ideas for topic, third bullet. "Designer Module 1 Visual Design, Topic Color" -> "Designer Module 1: Visual Design, Topic Color"
+
+### Module 6: Multimedia and Animations
+
+* Topic Movement and Animations
+  * Introduction. Added the word "content" in "Do not show blinking or flashing content that can cause seizures".
 
 ### Module 7: Forms Design
 
@@ -176,7 +188,7 @@
   * Ideas to Assess Knowledge, second bullet. Changed "turn on and off" to "control".
   * Ideas to Assess Knowledge, fourth bullet. Added more details about diversity and use of sign languages. Changed "understand written language well" to "use written language as their second language" to avoid judgement.
 * Topic Movement and Animations
-  * Introduction, first paragraph. Added warning to ensure instructors communicate the use of flashing content and make sure students understand the risks. "**Caution**: Blinking and flashing content can put some people at risk, including yourself. Let students know before showing blinking and flashing content. Ensure students understand the risks of being exposed to blinking and flashing content."
+  * Introduction, first paragraph. Added warning to ensure instructors do not show examples of flashing content and make sure students can privately opt out from seing the content. "**Caution**: Do not show blinking or flashing that can cause seizures. Moving content can cause nausea and other reactions. If you choose to show examples, give students enough time to privately opt out of seeing the content"."
   * Introduction, second paragraph. Rewritten second part "... Explain the difficulties these may present for some people with disabilities. Present approaches to using complex gestures appropriately in interaction design." to broad scope.
   * Teaching Ideas. Added warning to ensure instructors communicate the use of flashing content and make sure students understand the risks.
   * Teaching Ideas, first and second bullets. Split second sentence into two for better readability.
