@@ -14,50 +14,49 @@
 ### Module 1: visual Design
 
 * Topic Color
-  * Teaching Ideas for Topic, third bullet. "Show examples of interfaces that convey information exclusively with differences in color,' -> "Show examples of interfaces that convey information exclusively through differences in color,".
+  * Teaching Ideas for Topic, third bullet. Changed "with" to "through". "Show examples of interfaces that convey information exclusively with differences in color," -> "Show examples of interfaces that convey information exclusively through differences in color,".
 * Topic Orientation and Cues
-  * Introduction. "Explain how people with disabilities use visual and non-visual cues to orient on web pages and applications." -> "Explain how people with disabilities use visual and non-visual cues to orient themselves on web pages and applications."
+  * Introduction. Added "themselves". "Explain how people with disabilities use visual and non-visual cues to orient on web pages and applications." -> "Explain how people with disabilities use visual and non-visual cues to orient themselves on web pages and applications."
 
 ## Module 2; Information Design
 
-* Learning outcomes for module, seventh bullet. "evaluate the use of several methods to convey the information, including text, labels, instructions, semantics, and imagery" -> "evaluate the use of several methods to convey information, including text, labels, instructions, semantics, and imagery"
+* Learning outcomes for module, seventh bullet. Removed "the" before information. "evaluate the use of several methods to convey the information, including text, labels, instructions, semantics, and imagery" -> "evaluate the use of several methods to convey information, including text, labels, instructions, semantics, and imagery"
 * Topic Naming and Grouping
-  * Changed "personal information, payment methods, and consent to legal conditions" to "personal information, payment methods, or consent to legal conditions" in Learning outcomes for topic, fourth bullet, and Teaching ideas for topic, fourth bullet.
+  * Changed "personal information, payment methods, and consent to legal conditions" to "personal information, payment methods, or consent to legal conditions" in Learning outcomes for topic, fourth bullet, and teaching ideas for topic, fourth bullet.
 * Topic Tables
-  * Learning Outcomes for Topic, third bullet. Changed "its" to "their" in "evaluate the use of complex tables and select simpler ways to provide the information, for example [...]"
+  * Learning Outcomes for Topic, third bullet. Changed "its" to "their". "define graphical representations of complex tables that help users more easily understand their purpose and meaning"
 
 ### Module 3: Navigation Design
 
 * Topic: Menus
-  * Ideas to Assess Knowledge, third bullet. "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the page location with respect to the entire website." -. "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the currently selected item."
+  * Ideas to Assess Knowledge, third bullet. Adjust scope of second sentence to actual assessment. "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the page location with respect to the entire website." -. "Give students a navigation menu and ask them to provide visual and non-visual indications about the currently selected item. Assess how students provide appropriate indications about the currently selected item."
 
 ### Module 4: Interaction Design
 
 * Topic Keyboard Interactions
-  * Introduction, second paragraph. "providing the keyboard interactions" -> "providing keyboard interactions.
-    Changed apostrophe position in "disrupt the users' expectations" -> "disrupt the user's expectations".
-* Topic gesture's and Motion
-  * Introduction. "Present approaches to using complex gestures appropriately in interaction design." -> "Present approaches to using complex gestures appropriately.
+  * Introduction, second paragraph. Remove "the". "providing the keyboard interactions" -> "providing keyboard interactions.
+    Changed apostrophe position. "disrupt the users' expectations" -> "disrupt the user's expectations".
+* Topic gestures and Motion
+  * Introduction. Remove "in interaction design" at end of sentence."Present approaches to using complex gestures appropriately in interaction design." -> "Present approaches to using complex gestures appropriately.
   * "difficulty to perform" -> "difficulty performing".
 
 ### Module 5: Images and Graphics
 
 * Topic Functional Images
-  * Learning outcomeds for topic, first bullet, third sub bullet. "adjacent text inside components to understand its function" -> "adjacent text inside components to understand their function"
-  * Teaching Ideas for topic, first bullet. Added "Emphasize that text alternatives must not include the component's role, for example "image", "link", or "button". The role will be announced by assistive technologies when conveyed programmatically in the implementation phase".
-  * Teaching Ideas for topic, third bullet. "Designer Module 1 Visual Design, Topic Color" -> "Designer Module 1: Visual Design, Topic Color"
+  * Learning outcomes for topic, first bullet, third sub bullet. "its" -> "their". "adjacent text inside components to understand its function" -> "adjacent text inside components to understand their function"
+  * Teaching Ideas for topic, third bullet. Fixed punctuation. "Designer Module 1 Visual Design, Topic Color" -> "Designer Module 1: Visual Design, Topic Color"
 
 ### Module 6: Multimedia and Animations
 
 * Topic Movement and Animations
-  * Introduction. Added the word "content" in "Do not show blinking or flashing content that can cause seizures".
+  * Introduction. Added the word "content". "Do not show blinking or flashing content that can cause seizures".
 
 ### Module 7: Forms Design
 
 * Topic Labels and Instructions
-  * Introduction. "Designer Module 2: Information Design, Topic: Naming and Grouping" -> "Designer Module 2: Information Design, Topic Naming and Grouping"
+  * Introduction. Fixed punctuation. "Designer Module 2: Information Design, Topic: Naming and Grouping" -> "Designer Module 2: Information Design, Topic Naming and Grouping"
 * Topic: Errors
-  * Ideas to assess knowledge for topic, third bullet. "Suggestion for correction" -> "suggestions for correction".
+  * Ideas to assess knowledge for topic, third bullet. Fixed grammar. "Suggestion for correction" -> "suggestions for correction".
 
 ---
 
@@ -188,7 +187,7 @@
   * Ideas to Assess Knowledge, second bullet. Changed "turn on and off" to "control".
   * Ideas to Assess Knowledge, fourth bullet. Added more details about diversity and use of sign languages. Changed "understand written language well" to "use written language as their second language" to avoid judgement.
 * Topic Movement and Animations
-  * Introduction, first paragraph. Added warning to ensure instructors do not show examples of flashing content and make sure students can privately opt out from seing the content. "**Caution**: Do not show blinking or flashing that can cause seizures. Moving content can cause nausea and other reactions. If you choose to show examples, give students enough time to privately opt out of seeing the content"."
+  * Introduction, first paragraph. Added warning to ensure instructors do not show examples of flashing content and make sure students can privately opt out from seeing the content. "**Caution**: Do not show blinking or flashing that can cause seizures. Moving content can cause nausea and other reactions. If you choose to show examples, give students enough time to privately opt out of seeing the content"."
   * Introduction, second paragraph. Rewritten second part "... Explain the difficulties these may present for some people with disabilities. Present approaches to using complex gestures appropriately in interaction design." to broad scope.
   * Teaching Ideas. Added warning to ensure instructors communicate the use of flashing content and make sure students understand the risks.
   * Teaching Ideas, first and second bullets. Split second sentence into two for better readability.
