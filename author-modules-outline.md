@@ -50,8 +50,8 @@ Students should be able to:
 
 Students should be able to:
 
-* explain how people with disabilities rely on alternatives to multimedia content (including audio descriptions of visual information, captions, transcripts, and sign language) to understand information contained in multimedia
-* create audio content with integrated descriptions that describe the visuals
+* explain how people with disabilities rely on alternatives to multimedia content (including audio description of visual information, captions, transcripts, and sign language) to understand information contained in multimedia
+* create audio content with integrated description that describe the visuals
 * create video content that can be  understood without hearing the audio
 * include sign language for video and audio content for users whose native language is sign language
 
