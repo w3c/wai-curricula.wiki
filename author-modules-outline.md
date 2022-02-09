@@ -1,6 +1,6 @@
 # Author Modules Outline
 
-The below is an outline for the future author modules curriculum.
+The below is an **early draft outline** for the future author modules curriculum.
 
 ## Module 1: Content Structure
 
