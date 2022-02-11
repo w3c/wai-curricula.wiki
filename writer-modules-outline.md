@@ -10,8 +10,8 @@ Students should be able to:
 
 * explain how people with disabilities rely on titles to understand and process content
 * write page titles that identify and describe the purpose of the page
-* provide the current step in the page title when the page is part of a multi-step process
-* provide most relevant and unique information before the information that is shared among different pages
+* provide information the current step in the page title when the page is part of a multi-step process
+* provide relevant and unique information first in page titles
 
 ## Module 2: Content Structure
 
@@ -22,7 +22,7 @@ Students should be able to:
 * explain how people with disabilities rely on headings, paragraphs, lists, and other semantic information to understand and process content
 * provide headings and their corresponding rank levels to help users identify the different content sections
 * provide sub headings to group related paragraphs
-* write content with appropriate structures to communicate content meaning, including lists, paragraphs, quotes, and others
+* collaborate with designers and developers to communicate content meaning through appropriate structures, including lists, paragraphs, quotes, and others
 
 ## Module 3: Links
 
@@ -31,11 +31,11 @@ Students should be able to:
 Students should be able to:
 
 * explain how people with disabilities rely on clear and meaningful link text to understand the link purpose
-* use clear and meaningful text to communicate the link purpose
-* provide relevant information about the link destination in the link text, including:
+* write clear and meaningful text to communicate the link purpose
+* provide relevant information about the link destination in the link text where possible, including:
   * the document title
-  * the document type
-  * the document format (when different from the source document)
+  * the document type and format (when different from the source document)
+  * if the link will ope a new window
 
 ## Module 4: Text Alternatives
 
@@ -43,7 +43,7 @@ Students should be able to:
 
 Students should be able to:
 
-* explain how people with disabilities rely on text alternatives for images (including diagrams, charts, maps, and infographics) to understand information
+l* explain how people with disabilities rely on text alternatives for images (including diagrams, charts, maps, and infographics) to understand information
 * create equivalent and understandable text alternatives for images
 * collaborate with other team members and subject-matter experts to create alternatives for charts, diagrams, maps, and other complex graphics included in the authoring phase
 
@@ -64,12 +64,12 @@ Students should be able to:
 
 Students should be able to:
 
-* explain how people with disabilities rely on labels and instructions to understand and interact with content
+* explain how people with disabilities rely on clear and meaningful instructions to understand and interact with content
 * provide textual and visual instructions that describe the overall purpose and intent of the content
 * create content with textual instructions that help understand the visual content, for example using text alternatives to communicate the information contained in an image
 * create content with visual instructions that help understand the textual content, for example using diagrams to explain multi-step processes communicated through text
 * provide instructions about the current step and about the total number of steps in a multi-step process
 * provide clear instructions when collecting user input, including:
   * expected input types and formats
-  * errors and guide users to fixx them when possible
+  * errors and guide users to fix them when possible
 
