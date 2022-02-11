@@ -1,6 +1,20 @@
-These page provides a schedule of previous, current, and future work on the WAI Curricula as well as changelogs when appropriate.
+Schedule and changelog for work on the WAI Curricula foundation, developer, designer, and Writer Modules through June 2022 (WAI-Guide end).
+
+Priority: Writer Modules
+
+== Writer Modules ==
+
+=== Schedule ===
+
+* February - March -- TF works on first ideas about  Writer Modules.
+* Late March -- Survey for TF and EOWG on overall curricula structure. Will contain proposed module titles, learning outcomes for module.  
+Ideally we agree on overall structure before fleshing out modules and topics.
+* Late April -- First complete draft for TF and EOWG survey.
+* Early June -- Thorough TF and EOWG review.
 
 == Designer Modules ==
+
+[https://www.w3.org/WAI/curricula/designer-modules/ Designer Modules] as agreed in [https://www.w3.org/2002/09/wbs/35532/designer-butterfly-approval/results January 2022 survey]
 
 === Schedule ===
 
