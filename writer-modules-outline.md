@@ -12,6 +12,7 @@ Students should be able to:
 * write page titles that identify and describe the purpose of the page
 * provide information the current step in the page title when the page is part of a multi-step process
 * provide relevant and unique information first in page titles
+* identify related requirements for designers and developers to make page titles perceivable visually and non-visually
 
 ## Module 2: Content Structure
 
@@ -23,6 +24,7 @@ Students should be able to:
 * provide headings and their corresponding rank levels to help users identify the different content sections
 * provide sub headings to group related paragraphs
 * collaborate with designers and developers to communicate content meaning through appropriate structures, including lists, paragraphs, quotes, and others
+* identify related requirements for designers and developers to make content structures perceivable visually and non-visually
 
 ## Module 3: Links
 
@@ -36,6 +38,7 @@ Students should be able to:
   * the document title
   * the document type and format (when different from the source document)
   * if the link will ope a new window
+* identify related requirements to make links perceivable and operable visually and non-visually
 
 ## Module 4: Text Alternatives
 
@@ -43,7 +46,7 @@ Students should be able to:
 
 Students should be able to:
 
-l* explain how people with disabilities rely on text alternatives for images (including diagrams, charts, maps, and infographics) to understand information
+* explain how people with disabilities rely on text alternatives for images (including diagrams, charts, maps, and infographics) to understand information
 * create equivalent and understandable text alternatives for images
 * collaborate with other team members and subject-matter experts to create alternatives for charts, diagrams, maps, and other complex graphics included in the authoring phase
 
@@ -56,7 +59,10 @@ Students should be able to:
 * explain how people with disabilities rely on alternatives to multimedia content (including description of visual information, captions, transcripts, and sign language) to understand information contained in multimedia content
 * create audio content with as much integrated descriptions as possible to help users who don't see the visuals understand the content
 * create video content that can be  understood without hearing the audio
-* collaborate with other subject-matter experts to include sign language for video and audio content for users whose native language is sign language
+* collaborate with other subject-matter experts to include
+  * description of visual information
+  * captions
+  * sign language
 
 ## Module 6: Instructions
 
@@ -71,5 +77,5 @@ Students should be able to:
 * provide instructions about the current step and about the total number of steps in a multi-step process
 * provide clear instructions when collecting user input, including:
   * expected input types and formats
-  * errors and guide users to fix them when possible
+  * error messages and guidance to fix them when possible
 
