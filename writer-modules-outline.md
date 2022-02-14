@@ -1,6 +1,6 @@
 # Writer Modules Outline
 
-The below is an outline for the writer modules.
+The below are ideas for the writer modules outline.
 
 ## Module 1: Page Titles
 
