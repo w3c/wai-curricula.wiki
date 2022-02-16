@@ -38,7 +38,7 @@ Students should be able to:
   * the document title
   * the document type and format (when different from the source document)
   * if the link will ope a new window
-* identify related requirements for designers andd developers to make links perceivable and operable visually and non-visually
+* identify related requirements for designers and developers to make links perceivable and operable visually and non-visually
 
 ## Module 4: Text Alternatives
 
@@ -49,7 +49,7 @@ Students should be able to:
 * explain how people with disabilities rely on text alternatives for images (including diagrams, charts, maps, and infographics) to understand information
 * create equivalent and understandable text alternatives for images
 * collaborate with other team members and subject-matter experts to create alternatives for charts, diagrams, maps, and other complex graphics included in the authoring phase
-* identify related requirements for designers andd developers to make text alternatives to images perceivable and operable visually and non-visually
+* identify related requirements for designers and developers to make text alternatives to images perceivable and operable visually and non-visually
 
 ## Module 5: Multimedia
 
