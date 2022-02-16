@@ -7,8 +7,8 @@ Priority: Writer Modules
 === Schedule ===
 
 * February - March -- TF works on first ideas about  Writer Modules.
-* Late March -- Survey for TF and EOWG on overall curricula structure. Will contain proposed module titles, learning outcomes for module.  
-Ideally we agree on overall structure before fleshing out modules and topics.
+* Late March -- Survey for TF and EOWG on overall curricula structure. Will contain proposed module titles, learning outcomes for module.
+    Ideally we agree on overall structure before fleshing out modules and topics.
 * Late April -- First complete draft for TF and EOWG survey.
 * Early June -- Thorough TF and EOWG review.
 
