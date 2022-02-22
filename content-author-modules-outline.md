@@ -138,14 +138,24 @@ Could cover:
 
 ## Module 5: Multimedia
 
+### Learning Outcomes for Module
+
+Students should be able to:
+
 * explain how people with disabilities rely on alternatives to multimedia content (including description of visual information, captions, transcripts, and sign language) to understand information contained in multimedia content
-* employ integrated description techniques where possible to help users who don't see the visuals understand the content
-* provide transcripts for audio and video content
-* create video content that can be  understood without hearing the audio
-* collaborate with other subject-matter experts to include
-  * description of visual information
-  * captions
-  * sign language
+* provide transcripts for audio content to help people who cannot hear the audio
+* create audio content with:
+  * clear and easy to understand speech
+  * minimized background audio and overall distractions where possible
+  * transcripts for people who cannot hear the audio
+* create video content with:
+  * visuals that help understand the audio where possible
+  * audio that helps understand the visuals where possible
+  * captions to help users who cannot hear the audio get the information
+  * transcripts for people who cannot hear the audio or see the visuals get the information
+* include descriptions of visual information for people who cannot see the videos by:
+  * integrating descriptions into the main audio where possible
+  * providing a separate description track or text file
 * employ tools that support including and controlling alternatives to audio and video content
 * identify related requirements for designers and developers to make the following perceivable and operable both visually and non-visually:
   * alternatives to multimedia content 
