@@ -8,7 +8,7 @@
   * "Accessible authoring tools" now links to [ATAG Overview Page](https://www.w3.org/WAI/standards-guidelines/atag/)
   * "WCAG 2" instead of "WCAG" added in SCs
 * Changed "visual and non-visual perception and operation of" to "accessible"
-    Rationale: Make sure to cover all disabilities.
+  Rationale: Make sure to cover all disabilities.
 * Changed "help" to "enable" to reinforce user needs
 * Removed "for example" as own sentence where appropriate -- Changed to either "These include" or ", For example, ..." as needed.
 * "Associate to" -> "associate with"
