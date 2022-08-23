@@ -75,16 +75,18 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Ideas to assess knowledge, second bullet --  "resource" -> "article" for clarity
   * Teaching resources: added [Page Structure (WAI Web Accessibility Tutorials)](https://www.w3.org/WAI/tutorials/page-structure)
 
-### [Module 3: Forms]((https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/forms/)
+### [Module 3: Forms](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/forms/)
 
 * Intro, first bullet -- added "error messages"
 * Learning outcomes, first bullet --  added "error messages"
 * Learning outcomes, fourth bullet is now: "include instructions about expected input types and formats"
 * Learning outcomes, fifth bullet is now: "write clear guidance for a multi-step process, including instructions about the current step and orientation about the total number of steps"
-  * Topic: Labels
-  * [[explain roles]] TBD
+* Topic: Labels
+  * [TBD] Explain why labels, instructions, and error messages require collaboration.
   * Teaching ideas, second bullet --  Removed "of" before "about" (typo)
 * Topic: Instructions
+  * [TBD] Add note that it's best practice for labels to be persistently visible
+  * [TBD] Explain why labels, instructions, and error messages require collaboration.
   * Intro: changed "orientation" to "information"
   * Learning outcomes, fourth bullet --  changed "orientation" to "information".
   * Teaching ideas, third bullet --  "which"-> "what"
@@ -92,6 +94,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Teaching ideas, fifth bullet --  deleted "about" before "the total number of steps"
   * Ideas to assess knowledge, first bullet --  "for" -> "of"
 * Topic: Error messages
+  * [TBD] Explain why labels, instructions, and error messages require collaboration.
   * Intro, first paragraph -- "and correct their submission" -> "and, if possible, correct it".
   * Teaching ideas, second bullet --  added "or purpose"
 * Teaching resources:
