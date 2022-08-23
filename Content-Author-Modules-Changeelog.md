@@ -4,16 +4,19 @@
 
 ### Throughout
 
-* competencies for instructors -- "Accessible authoring tools" now links to [ATAG Overview Page](https://www.w3.org/WAI/standards-guidelines/atag/)
-* "2" added in WCAG SC competencies for instructors
-* Changed "visual and non-visual perception and operation of" to "accessible" -- Rationale: Make sure to cover all disabilities.
+* competencies for instructors
+  * "Accessible authoring tools" now links to [ATAG Overview Page](https://www.w3.org/WAI/standards-guidelines/atag/)
+  * "WCAG 2" instead of "WCAG" added in SCs
+* Changed "visual and non-visual perception and operation of" to "accessible"
+    Rationale: Make sure to cover all disabilities.
 * Changed "help" to "enable" to reinforce user needs
 * Removed "for example" as own sentence where appropriate -- Changed to either "These include" or ", For example, ..." as needed.
 * "Associate to" -> "associate with"
-* Plural to singular forms --  "tables of contents" -> "a table of contents", "magnifying glasses" -> "a magnifying glass", etc.
+* Plural to singular -- "tables of contents" -> "a table of contents", "magnifying glasses" -> "a magnifying glass", etc.
 * Teaching ideas, throughout -- Changed "demonstrate assistive technology interaction" to "demonstrate the use of voice commands, keystrokes, and gestures for assistive technologies to ..." for clarity 
 * Teaching ideas, throughout -- "Some authoring tools let specify" -> "some authoring tools let content authors specify" for better grammar.
-* Assessment ideas, throughout -- Changed scope to "a given authoring tool" instead of "an authoring tool of their choice". Most content authors don't choose their authoring tool.
+* Assessment ideas, throughout -- Changed scope to "a given authoring tool" instead of "an authoring tool of their choice".
+    Rationale: Most content authors don't choose their authoring tool.
 
 ### [Overview Page](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/)
 
