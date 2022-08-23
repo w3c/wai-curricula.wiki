@@ -7,16 +7,14 @@
 * competencies for instructors
   * "Accessible authoring tools" now links to [ATAG Overview Page](https://www.w3.org/WAI/standards-guidelines/atag/)
   * "WCAG 2" instead of "WCAG" added in SCs
-* Changed "visual and non-visual perception and operation of" to "accessible"
-  Rationale: Make sure to cover all disabilities.
+* Changed "visual and non-visual perception and operation of" to "accessible"<br>Rationale: Make sure to cover all disabilities.
 * Changed "help" to "enable" to reinforce user needs
 * Removed "for example" as own sentence where appropriate -- Changed to either "These include" or ", For example, ..." as needed.
 * "Associate to" -> "associate with"
 * Plural to singular -- "tables of contents" -> "a table of contents", "magnifying glasses" -> "a magnifying glass", etc.
 * Teaching ideas, throughout -- Changed "demonstrate assistive technology interaction" to "demonstrate the use of voice commands, keystrokes, and gestures for assistive technologies to ..." for clarity 
 * Teaching ideas, throughout -- "Some authoring tools let specify" -> "some authoring tools let content authors specify" for better grammar.
-* Assessment ideas, throughout -- Changed scope to "a given authoring tool" instead of "an authoring tool of their choice".
-    Rationale: Most content authors don't choose their authoring tool.
+* Assessment ideas, throughout -- Changed scope to "a given authoring tool" instead of "an authoring tool of their choice".<br>Rationale: Most content authors don't choose their authoring tool.
 
 ### [Overview Page](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/)
 
@@ -162,7 +160,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
     * Added [Understand the User Needs and Experiences of People with Disabilities ](https://www.w3.org/WAI/media/av/users-orgs/#understand-the-user-needs-and-experiences-of-people-with-disabilities).
     * Intro, second paragraph -- changed resource to [Audio Content and Video Content](https://www.w3.org/WAI/media/av/av-content/). Was previously [Planning Audio and Video](https://www.w3.org/WAI/media/av/planning/).
   * Learning outcomes, first bullet. Simplified first two sub bullets "audio/video" "live/prerecorded"
-  * Learning outcome,s last bullet --  "provide rationale for not including one or more alternatives to multimedia content" -> "explain why non-substantive audio and video content does not need alternatives" for better alignment with multimedia resource.
+  * Learning outcomes, last bullet --  "provide rationale for not including one or more alternatives to multimedia content" -> "explain why non-substantive audio and video content does not need alternatives" for better alignment with multimedia resource.
   * Teaching ideas, first bullet --  Rewritten to underline the most relevant info.
   * Added teaching idea, second bullet, to better cover user needs.
   * Teaching ideas, third bullet --  added resource [Audio Content and Video Content](https://www.w3.org/WAI/media/av/av-content/).
