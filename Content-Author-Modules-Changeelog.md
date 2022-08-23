@@ -55,7 +55,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 * Throughout: "headings and their corresponding ranks levels" -> "heading hierarchies"
 * Throughout: "Tables of contents" -> "a table of contents"
 * Learning outcomes, second bullet --  changed to "provide meaningful and consistent heading hierarchies for users to identify and navigate content sections" to clarify scope
-* Competencies: Added Module 1 Clear CContent to student competencies.
+* Competencies: Added Module 1 Clear Content to student competencies.
 * Topic: Headings
   * Intro:  Reworded for clarity. "The heading hierarchy communicates the structure of web pages and documents. Headings enable people with disabilities to identify and navigate the different content sections. Explain different purposes of headings and how to include them".
   * Teaching Ideas, second bullet --  "Entitling" -> "identifying"
@@ -114,7 +114,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 * Topic: Complex Images
   * Intro: added "contained" before "in the image"
   * Learning outcomes, second to last bullet --  now talks about data visualizations as visual alternatives only: "provide other graphical representations as alternative data visualizations for complex images"
-  * Teaching ideas,sa second bullet --  Added at the end: Emphasize that it is best practice to display instructions on how to get to the long descriptions on screen, as they are beneficial for all users."
+  * Teaching ideas, second bullet --  Added at the end: Emphasize that it is best practice to display instructions on how to get to the long descriptions on screen, as they are beneficial for all users."
   * Added teaching resource [Inaccessibility of CAPTCHA](https://www.w3.org/TR/turingtest/)
 
 ### [Module 5: Data Tables](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/data-tables/)
@@ -151,7 +151,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 * Intro, first bullet -- Shortened out by removing alternatives
 * Intro second bullet now reads "* cover transcripts, description of visual information (also called audio description, video description, or described video), captions (also known as subtitles), and sign languages"
 * Learning outcomes, second bullet, fourth sub bullet --  "additional" -> "separate"
-* Learning outcomes, second bullet, five sub bullet"match the video and audio information when possible to help different groups of users understand the content" -> "provide redundancy for different sensory characteristics to help different groups of users understand the content"  for better alignment with multimedia resource.
+* Learning outcomes, second bullet, five sub bullet -- "match the video and audio information when possible to help different groups of users understand the content" -> "provide redundancy for different sensory characteristics to help different groups of users understand the content"  for better alignment with multimedia resource.
 * Students competencies: Added "Audio and video content creation"
 * Instructor competencies: Added [WCAG Success Criterion 1.4.7 Low or No Background Audio](https://www.w3.org/WAI/WCAG21/quickref/#low-or-no-background-audio).
 * Topic: Planning Audio and video Content
@@ -165,7 +165,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Added teaching idea, second bullet, to better cover user needs.
   * Teaching ideas, third bullet --  added resource [Audio Content and Video Content](https://www.w3.org/WAI/media/av/av-content/).
   * Teaching ideas, fourth bullet : Removed "Explain the requirements for content to flash only up to three times in one second or to be below the general flash and red flash thresholds".
-  * Teaching ideas, fifth bullet --  SStreamlined and focused on planning.
+  * Teaching ideas, fifth bullet --  Streamlined and focused on planning.
   * Updated assessment ideas to reflect new learning outcomes wording and scope
 * topic: Transcripts
   * Updated intro to cover user needs and explain how transcripts can be created easier.
