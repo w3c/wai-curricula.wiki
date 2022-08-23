@@ -183,5 +183,5 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Rewritten teaching ideas, first bullet, for better alignment with multimedia resource.
   * Teaching ideas, second bullet qualifies why automatically generated captions do not cover user needs and explain what else to do if starting with automatically generated captions.
 * Topic: Description of Visual Information
-  * Rewritten based on [EOWG discussion 15 July](https://www.w3.org/2022/07/15-eo-minutes.html#t01) and [EOWG discussion 22 July](https://www.w3.org/2022/07/22-eo-minutes.html#t01)
+  * Rewritten based on[Shawn suggestions and +1s on GitHub](https://github.com/w3c/wai-curricula/issues/569#issuecomment-1201602863)
 
