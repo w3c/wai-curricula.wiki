@@ -47,7 +47,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Assessment, first bullet --  added "and link text" to assessment scope. Combined with previous bullet three.
   * Assessment ideas, third bullet --  Added new assessment: "practical &mdash; Have students visit a page with inaccessible title and link text. Ask students to identify inaccessible examples and to propose accessible alternatives for the inaccessible examples. Assess how students identify inaccessible titles and link text and propose accessible alternatives".
 * Topic: Visual Appearance
-  * Rewritten to better cover visual aspects that content authors may contribute to, including sufficient contrast ratios, fonts that are easy to read, grouping, spacing, text alignment, and others.
+  * Rewritten to better cover visual aspects that content authors may contribute to, including sufficient contrast ratios, fonts that are easy to read, text spacing, text alignment, content grouping, and others.
 
 ### [Module 2 Structure](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/structure/)
 
@@ -119,9 +119,9 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 
 ### [Module 5: Data Tables](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/data-tables/)
 
-* Intro, first bullet --  "visual and non-visual identification of header and data cells" -> "visual and non-visual relations between the table cells"
+* Intro, first bullet -- "visual and non-visual identification of header and data cells" -> "visual and non-visual relations between the table cells" for clarity
 * learning outcomes, second bullet --  Qualifies data visualizations as a visual alternative "provide data tables as an alternative to data visualizations contained in charts, diagrams, and infographics"
-* Learning outcomes, fifth bullet --  "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" -> "identify situations where tables are used only for layout purposes"
+* [TBD] Learning outcomes, fifth bullet --  "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" -> "explain why tables used for layout purposes can communicate inaccurate information about the content structure and avoid using them when possible"
 * Learning outcomes, last bullet --  "appropriate contrast ratio" -> "sufficient contrast ratios" to align with  EOWG terminology.
 * Topic: Table Header Cells
   * Learning outcomes, second bullet --  "headers cells" -> "header cells".
