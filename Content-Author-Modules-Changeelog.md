@@ -82,20 +82,21 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 * Learning outcomes, fourth bullet is now: "include instructions about expected input types and formats"
 * Learning outcomes, fifth bullet is now: "write clear guidance for a multi-step process, including instructions about the current step and orientation about the total number of steps"
 * Topic: Labels
-  * [TBD] Explain why labels, instructions, and error messages require collaboration.
+  * Intro, second paragraph -- To avoid inaccuracies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible labels. When the latter, different team members, including content authors, designers, and developers, need to collaborate to specify the text and appearance of the label as well as to associate the label with its corresponding control".
+  * Teaching ideas, first bullet -- Added bit for authors to avoid the use of placeholder text and to have labels persistently visible on the page.
   * Teaching ideas, second bullet --  Removed "of" before "about" (typo)
+  * Teaching ideas, third bullet -- Streamlined for clarity.
 * Topic: Instructions
-  * [TBD] Add note that it's best practice for labels to be persistently visible
-  * [TBD] Explain why labels, instructions, and error messages require collaboration.
-  * Intro: changed "orientation" to "information"
+  * Intro, first paragraph -- changed "orientation" to "information"
+  * Intro, second paragraph -- To avoid inaccuracies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible instructions. When the latter, different team members, including content authors, designers, and developers, need to collaborate to specify the text and appearance of the instructions as well as to implement the instructions".
   * Learning outcomes, fourth bullet --  changed "orientation" to "information".
   * Teaching ideas, third bullet --  "which"-> "what"
   * Teaching ideas, fourth bullet --  "as well as" -> "or"; "security and purpose" -> "security or purpose"
   * Teaching ideas, fifth bullet --  deleted "about" before "the total number of steps"
   * Ideas to assess knowledge, first bullet --  "for" -> "of"
 * Topic: Error messages
-  * [TBD] Explain why labels, instructions, and error messages require collaboration.
   * Intro, first paragraph -- "and correct their submission" -> "and, if possible, correct it".
+  * Intro, second paragraph -- To avoid inaccuracies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible error messages. When the latter, different team members, including content authors, designers, and developers, need to collaborate to specify the appearance of the error messages as well as to implement the error messages".
   * Teaching ideas, second bullet --  added "or purpose"
 * Teaching resources:
   * Added [Forms (WAI Web Accessibility Tutorials)](https://www.w3.org/WAI/tutorials/forms)
