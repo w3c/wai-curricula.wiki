@@ -125,7 +125,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
 
 * Intro, first bullet -- "visual and non-visual identification of header and data cells" -> "visual and non-visual relations between the table cells" for clarity
 * learning outcomes, second bullet --  Qualifies data visualizations as a visual alternative "provide data tables as an alternative to data visualizations contained in charts, diagrams, and infographics"
-* [TBD] Learning outcomes, fifth bullet --  "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" -> "explain why tables used for layout purposes can communicate inaccurate information about the content structure and avoid using them when possible"
+* Learning outcomes, fifth bullet --  Reinforced message that layout tables should be avoided. Changed "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" to "explain the accessibility considerations of using layout tables and avoid using layout tables when possible"
 * Learning outcomes, last bullet --  "appropriate contrast ratio" -> "sufficient contrast ratios" to align with  EOWG terminology.
 * Topic: Table Header Cells
   * Learning outcomes, second bullet --  "headers cells" -> "header cells".
