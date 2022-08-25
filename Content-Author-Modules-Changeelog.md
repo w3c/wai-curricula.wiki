@@ -167,8 +167,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Teaching ideas, first bullet --  Rewritten to underline the most relevant info.
   * Added teaching idea, second bullet, to better cover user needs.
   * Teaching ideas, third bullet --  added resource [Audio Content and Video Content](https://www.w3.org/WAI/media/av/av-content/).
-  * Teaching ideas, fourth bullet : Removed "Explain the requirements for content to flash only up to three times in one second or to be below the general flash and red flash thresholds".
-  * Teaching ideas, fifth bullet --  Streamlined and focused on planning.
+  * Teaching ideas, fourth bullet -- Made shorter for clarity and because we already link to the Understanding document.  * Teaching ideas, fifth bullet --  Streamlined and focused on planning.
   * Updated assessment ideas to reflect new learning outcomes wording and scope
 * topic: Transcripts
   * Updated intro to cover user needs and explain how transcripts can be created easier.
