@@ -66,10 +66,9 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * [New] Teaching ideas, third bullet --  "Refer back to [Content Author Module 1: Clear content](/curricula/content-author-modules/clear-content/). Explain that structured lists favor readability of the content. Information provided using inline lists inside paragraphs is more difficult to understand".
   * Ideas to Assess Knowledge, first bullet --  added "description lists" for consistency.
 * Topic: Orientation and Navigation
-  * Keyboard issue pending
-  * "Tables of contents" -> "table of contents" for clarity
-  * "links" -> "a link" for clarity
-  * "back to top links" -> "a back to top link" for clarity
+  * Throughout -- Plural to singular:   * "Tables of contents" -> "a table of contents", "links" -> "a link", "back to top links" -> "a back to top link". 
+  * Throughout -- "navigate content" -> "navigate through content" for better grammar.
+  * [TBD] Update changed keyboard references
   * "long passages of content" -> "long passages of text"
   * Teaching ideas, first bullet --  "where they are" -> "the overall structure" for clarity
   * Ideas to assess knowledge, second bullet --  "resource" -> "article" for clarity
