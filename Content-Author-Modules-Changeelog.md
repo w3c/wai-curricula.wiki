@@ -47,7 +47,7 @@ Added explanatory paragraph before foundation prerequisites to clarify scope
   * Assessment, first bullet --  added "and link text" to assessment scope. Combined with previous bullet three.
   * Assessment ideas, third bullet --  Added new assessment: "practical &mdash; Have students visit a page with inaccessible title and link text. Ask students to identify inaccessible examples and to propose accessible alternatives for the inaccessible examples. Assess how students identify inaccessible titles and link text and propose accessible alternatives".
 * Topic: Visual Appearance
-  * Rewritten to better cover visual aspects that content authors may contribute to, including sufficient contrast ratios, fonts that are easy to read, text spacing, text alignment, content grouping, and others.
+  * Rewritten to better cover visual aspects that content authors may contribute to, including sufficient contrast ratios, fonts that are easy to read, text spacing, text alignment, content grouping, and use of imagery to complement text content.
 
 ### [Module 2 Structure](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/structure/)
 
