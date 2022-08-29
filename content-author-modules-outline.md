@@ -2,7 +2,7 @@
 
 The below are ideas for the content author modules outline.
 
-## Module 1: Text Content
+## Module 1: Clear Writing
 
 * explain how people with disabilities rely on clear, easy-to-understand, and easy-to-read language to process text content
 * write text using plain language
@@ -16,8 +16,6 @@ The below are ideas for the content author modules outline.
 * provide clear and concise instructions for overall content and specific input requirements
 
 ### Topic: Plain Language
-
-Could cover:
 
 * clear language
 * simple language
@@ -144,11 +142,9 @@ Students should be able to:
 
 * explain how people with disabilities rely on alternatives to multimedia content (including description of visual information, captions, transcripts, and sign language) to understand information contained in multimedia content
 * provide transcripts for audio content to help people who cannot hear the audio
-* create audio content with:
+* create audio and video content with:
   * clear and easy to understand speech
   * minimized background audio and overall distractions where possible
-  * transcripts for people who cannot hear the audio
-* create video content with:
   * visuals that help understand the audio where possible
   * audio that helps understand the visuals where possible
   * captions to help users who cannot hear the audio get the information
@@ -162,7 +158,7 @@ Students should be able to:
   * media players
   * media player controls
 
-## Module 6: Instructions
+## Module 6: Labels and Instructions
 
 ### Learning Outcomes for Module
 
