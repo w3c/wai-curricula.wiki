@@ -1,5 +1,10 @@
 # Content Author Modules
 
+## Overall Changes
+
+* Updated titles so that they are in sync with [Content Author Modules](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/)
+* Added "Next" to pagination bar in [Designer Module 7: Rich Applications](https://wai-curricula.netlify.app/curricula/developer-modules/rich-applications).
+
 ## Changes after [thorough review survey](https://www.w3.org/2002/09/wbs/35532/curriculaContentAuthorsMonkeReview/results)
 
 ### Throughout
