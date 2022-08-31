@@ -33,6 +33,7 @@
 * Intro, first bullet -- Added "visual presentation" to reflect current module content.
 * Learning outcome, first bullet -- Added "visual presentation" to reflect current module content.
 * Learning outcomes, third bullet -- Changed to "describe methods to provide the extended form for abbreviations and acronyms" to better align with content author's scope
+* Instructor competencies -- Added SCs that apply based on changed to topic Visual Appearance.
 * Topic: Easy to Understand Language
   * Intro paragraph
     * Deleted "some groups" as it added unnecessary complexity.
@@ -42,6 +43,7 @@
     * Added "when possible" at the end
   * Teaching ideas, third bullet --  rewritten for clarity: "Provide text passages with clear, easy to read, and easy to understand language. Compare those passages with others that are overly complex and harder to understand. Demonstrate the use of readability tests and other checkers from authoring tools to provide editor suggestions on content readability. Emphasize that clear writing is essential for people with disabilities to effectively understand and use content, furthermore, it also benefits all users".
   * Teaching ideas, last bullet --  rewritten for clarity: "Explain that assistive technologies need language indicators for the main language, as well as language indicators for any changes in language for multilingual content".
+  * Added idea to assess knowledge, last bullet, to better cover content language.
 * Topic: Titles and Link Text
   * Intro, first paragraph -- Rewritten for clarity: "The page title is essential for some groups of people with disabilities to know the purpose of the page. The link text is crucial for those groups to know where the link lands".
   * Intro -- Added a second paragraph: "Show examples of accessible page titles and link text. Explain that it is best practice to put unique and most relevant information first in page titles to favor readability and efficiency. For details, see [Provide Informative, Unique Page Titles](https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles), and [Make Link Test Meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)".
@@ -55,19 +57,20 @@
 ### [Module 2 Structure](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/structure/)
 
 * Throughout -- "meaningful sequences" is qualified, such as in learning outcomes, fourth bullet, second sub bullet, to clarify meaning
-* Throughout -- "headings and their corresponding ranks levels" -> "heading hierarchies"
+* Throughout -- "headings and their corresponding rank levels" -> "heading hierarchies"
 * Throughout -- "Tables of contents" -> "a table of contents"
 * Learning outcomes, second bullet --  changed to "provide meaningful and consistent heading hierarchies for users to identify and navigate content sections" to clarify scope
-* Competencies -- Added Module 1 Clear Content to student competencies.
+* Competencies -- Added Content Author Module 1 Clear Content to student competencies.
 * Topic: Headings
   * Intro -- Reworded for clarity. "The heading hierarchy communicates the structure of web pages and documents. Headings enable people with disabilities to identify and navigate the different content sections. Explain different purposes of headings and how to include them".
   * Teaching Ideas, second bullet --  "Entitling" -> "identifying"
-  * Ideas to assess knowledge, last bullet -- Changed scope to: "Have students visit a page with an inaccessible heading hierarchy. Ask students to identify inaccessible examples and to propose accessible alternatives for the inaccessible examples. Assess how students identify inaccessible heading hierarchies and propose accessible alternatives".
+  * Ideas to assess knowledge, last bullet -- Changed to: .
 * Topic: Paragraphs and Lists
   * Teaching ideas, first bullet --  added "Mention that different assistive technologies announce terms and descriptions of a definition list differently. Some may not support description lists".
   * [New] Teaching ideas, third bullet --  "Refer back to [Content Author Module 1: Clear content](/curricula/content-author-modules/clear-content/). Explain that structured lists favor readability of the content. Information provided using inline lists inside paragraphs is more difficult to understand".
   * Ideas to Assess Knowledge, first bullet --  added "description lists" for consistency.
 * Topic: Orientation and Navigation
+  * Intro, second paragraph -- To avoid potential inconsistencies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible navigation and orientation methods. When the latter occurs, different team members, including content authors, designers, and developers, need to collaborate to specify the visual appearance of and interaction with these methods".
   * Throughout -- Plural to singular:   * "Tables of contents" -> "a table of contents", "links" -> "a link", "back to top links" -> "a back to top link". 
   * Throughout -- "navigate content" -> "navigate through content" for better grammar.
   * [TBD] Update changed keyboard references
@@ -105,7 +108,8 @@
 * Throughout: changed brackets to dashes where appropriate for definitions
 * Competencies: added prior modules to students competencies
 * Topic: Informative images
-  * Intro, first paragraph. Rewritten for clarity: "Informative images convey information visually, for example through a picture or illustration. They require a short, clear description provided in the image text alternative or through the adjacent text".
+  * Intro, first paragraph -- Rewritten for clarity: "Informative images convey information visually, for example through a picture or illustration. They require a short, clear description provided in the image text alternative or through the adjacent text".
+  * Intro, second paragraph -- Established the relation between informative and decorative images: "When images do not convey information, they are marked as decorative with an empty alternative text".
   * Learning outcomes, third bullet --  "textual information" -> "text content"
   * Learning outcomes, last bullet -- rewritten sub bullets: "support the inclusion of alternative text for informative images", "support marking an image as decorative", "enable authors to amend automatically generated text alternatives for quality and accuracy", "produce appropriate markup for informative and decorative images", "support different modalities of CAPTCHA, including visual, auditory, and biometrics"
   * Teaching ideas, first bullet --  "Images" -> "text adjacent to the image"
@@ -114,30 +118,36 @@
   * Intro -- Clarified examples: "a magnifying glass for search, an envelope for mail, and a printer for print functionality"
   * Added teaching idea, third bullet --  "* Refer back to [Content Author Module 1: Clear Content](/curricula/content-author-modules/clear-content). Demonstrate the use of iconography to provide information and functionality. Explain that it is best practice to complement icons with text that helps people understand the icons meaning".
 * Topic: Complex Images
-  * Intro -- added "contained" before "in the image"
+  * Intro
+    * Added "contained" before "in the image".
+    * Second sentence: "These images" -> "Complex images".
   * Learning outcomes, second to last bullet --  now talks about data visualizations as visual alternatives only: "provide other graphical representations as alternative data visualizations for complex images"
   * Teaching ideas, second bullet --  Added at the end: Emphasize that it is best practice to display instructions on how to get to the long descriptions on screen, as they are beneficial for all users."
-  * Added teaching resource [Inaccessibility of CAPTCHA](https://www.w3.org/TR/turingtest/)
+* Ideas to Assess Knowledge for Module -- first bullet: "The different ways to provide text alternatives" -> "how to provide text alternatives".
+* Added teaching resource [Inaccessibility of CAPTCHA](https://www.w3.org/TR/turingtest/)
 
 ### [Module 5: Data Tables](https://content-author-modules--wai-curricula.netlify.app/curricula/content-author-modules/data-tables/)
 
 * Intro, first bullet -- "visual and non-visual identification of header and data cells" -> "visual and non-visual relations between the table cells" for clarity
-* learning outcomes, second bullet --  Qualifies data visualizations as a visual alternative "provide data tables as an alternative to data visualizations contained in charts, diagrams, and infographics"
+* learning outcomes, second bullet --  Qualifies data visualizations as a visual alternative: "provide data tables as an alternative to data visualizations contained in charts, diagrams, and infographics".
 * Learning outcomes, fifth bullet --  Reinforced message that layout tables should be avoided. Changed "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" to "explain the accessibility considerations of using layout tables and avoid using layout tables when possible"
 * Learning outcomes, last bullet --  "appropriate contrast ratio" -> "sufficient contrast ratios" to align with  EOWG terminology.
 * Topic: Table Header Cells
   * Teaching ideas, second bullet --  "the data the column or row contains" -> "the data in the column or row"
+  * Teaching ideas, third bullet -- "That information" -> "the headers scope".
 * Topic: Table Data Cells
-  * intro -- Rewritten for clarity: "Table data cells contain the individual pieces of data that make up the content of the table. Explain how clear and meaningful order and relations in tables help people with disabilities better understand the table contents".
+  * intro -- Rewritten for clarity: "Table data cells contain the individual pieces of data that make up the table. Explain how clear and meaningful order and relations in tables help people with disabilities better understand the table contents".
   * Learning outcomes, second bullet --  "information about a specific type of data" -> "specific pieces of data that make up the table"
-* Learning outcomes, fourth bullet --  changed "meaningful sequence" to "order and relations" for clarity
-  * Learning outcomes, second to last bullet --  added "split complex tables into simpler ones to make the information easier to understand"
-* Learning outcomes, last bullet --  split into sub bullets for more clarity
-* Teaching ideas, second bullet --  Rewritten for clarity: "Explain that data cells contain the specific pieces of data that make up the table. Explain that cells spanning multiple rows or columns are problematic for some people that have difficulty to understand the cell's scope".
+  * Learning outcomes, fourth bullet --  changed "meaningful sequence" to "order and relations" for clarity
+  * Learning outcomes, fifth bullet --  added "split complex tables into simpler ones to make the information easier to understand"
+  * Learning outcomes, sixth bullet -- Added "specify the scope for cells that span multiple rows or columns".
+  * Learning outcomes, last bullet --  split into sub bullets for more clarity
+  * Teaching ideas, second bullet --  Rewritten for clarity: "Explain that data cells contain the specific pieces of data that make up the table. Explain that cells spanning multiple rows or columns are problematic for some people that have difficulty to understand the cell's scope".
   * Added teaching ideas, third bullet --  "Show examples of complex tables. Demonstrate how to split them into simpler ones to make the information easier to understand".
   * Simplified idea to assess knowledge, first bullet --  "what type of information data cells should contain" -> "what a data cell contains"
 * Topic: Table Summaries and Descriptions
   * Intro [[ Rewritten to explain that summaries explain the table purpose.
+  * Learning outcomes, second bullet -- Added "identify the table purpose".
   * Teaching ideas, second bullet --  explain that table summaries identify the table purpose
   * Teaching ideas, last bullet --  Added at the end: "Others may have just one "caption" field for both the summary and the description".
 * Ideas to assess knowledge for module, first bullet -- changed to accommodate for data visualizations as only visual.
@@ -179,7 +189,8 @@
   * Learning outcomes, second bullet now reads: "ensure availability of accurate captions that match the language(s) of the spoken audio"
   * Added learning outcomes, third bullet, for better alignment with multimedia resource.
   * Rewritten teaching ideas, first bullet, for better alignment with multimedia resource.
-  * Teaching ideas, second bullet qualifies why automatically generated captions do not cover user needs and explain what else to do if starting with automatically generated captions.
+  * Teaching ideas, second bullet qualifies why automatically generated captions do not cover user needs and explain what to do if starting with automatically generated captions.
+  * Ideas to Assess Knowledge, second bullet -- Qualifies what to do if starting with automated captions.
 * Topic: Description of Visual Information
   * Rewritten based on[Shawn suggestions and +1s on GitHub](https://github.com/w3c/wai-curricula/issues/569#issuecomment-1201602863)
 
