@@ -33,12 +33,14 @@
 * Intro, first bullet -- Added "visual presentation" to reflect current module content.
 * Learning outcome, first bullet -- Added "visual presentation" to reflect current module content.
 * Learning outcomes, third bullet -- Changed to "describe methods to provide the extended form for abbreviations and acronyms" to better align with content author's scope
+* Learning outcomes,  sixth bullet -- Split into sub bullets for clarity and easier readability.
 * Instructor competencies -- Added SCs that apply based on changed to topic Visual Appearance.
 * Topic: Easy to Understand Language
   * Intro paragraph
     * Deleted "some groups" as it added unnecessary complexity.
     * Added "the" before "characteristics" for clarity.
   * Learning outcomes, third bullet is now: "provide explanations for complex terms and jargon based on audience and context"
+  * Teaching ideas, first bullet -- Changed "a glossary of terms in the document" to "a glossary of terms in the resource or document" for better coverage of web-based resources.
   * Teaching ideas, second bullet
     * Added "when possible" at the end
   * Teaching ideas, third bullet --  rewritten for clarity: "Provide text passages with clear, easy to read, and easy to understand language. Compare those passages with others that are overly complex and harder to understand. Demonstrate the use of readability tests and other checkers from authoring tools to provide editor suggestions on content readability. Emphasize that clear writing is essential for people with disabilities to effectively understand and use content, furthermore, it also benefits all users".
@@ -63,6 +65,7 @@
 * Competencies -- Added Content Author Module 1 Clear Content to student competencies.
 * Topic: Headings
   * Intro -- Reworded for clarity. "The heading hierarchy communicates the structure of web pages and documents. Headings enable people with disabilities to identify and navigate the different content sections. Explain different purposes of headings and how to include them".
+  * Learning outcomes, fourth bullet -- Rewritten for clarity: "describe the accessibility considerations when changing the default visual appearance of headings, including the potential inaccessibility of the selected custom visual appearance | the generated markup.
   * Teaching Ideas, second bullet --  "Entitling" -> "identifying"
   * Ideas to assess knowledge, last bullet -- Changed to: .
 * Topic: Paragraphs and Lists
@@ -99,7 +102,9 @@
 * Topic: Error messages
   * Intro, first paragraph -- "and correct their submission" -> "and, if possible, correct it".
   * Intro, second paragraph -- To avoid inaccuracies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible error messages. When the latter occurs, different team members, including content authors, designers, and developers, need to collaborate to specify the appearance of the error messages as well as to implement the error messages".
-  * Teaching ideas, second bullet --  added "or purpose"
+  * Teaching ideas, second bullet
+    * Changed "Demonstrate" to "Have students" for more active learning.
+    * Added "or purpose"
 * Teaching resources:
   * Added [Forms (WAI Web Accessibility Tutorials)](https://www.w3.org/WAI/tutorials/forms)
 
@@ -133,6 +138,7 @@
 * Learning outcomes, fifth bullet --  Reinforced message that layout tables should be avoided. Changed "collaborate with designers and developers to present multi-column content using CSS styles instead of layout tables" to "explain the accessibility considerations of using layout tables and avoid using layout tables when possible"
 * Learning outcomes, last bullet --  "appropriate contrast ratio" -> "sufficient contrast ratios" to align with  EOWG terminology.
 * Topic: Table Header Cells
+  * Teaching ideas,  first bullet -- Changed "assistive technologies" to "screen readers" for clarity.
   * Teaching ideas, second bullet --  "the data the column or row contains" -> "the data in the column or row"
   * Teaching ideas, third bullet -- "That information" -> "the headers scope".
 * Topic: Table Data Cells
@@ -142,6 +148,7 @@
   * Learning outcomes, fifth bullet --  added "split complex tables into simpler ones to make the information easier to understand"
   * Learning outcomes, sixth bullet -- Added "specify the scope for cells that span multiple rows or columns".
   * Learning outcomes, last bullet --  split into sub bullets for more clarity
+  * Teaching ideas,  first bullet -- Changed "assistive technologies" to "screen readers" for clarity.
   * Teaching ideas, second bullet --  Rewritten for clarity: "Explain that data cells contain the specific pieces of data that make up the table. Explain that cells spanning multiple rows or columns are problematic for some people that have difficulty to understand the cell's scope".
   * Added teaching ideas, third bullet --  "Show examples of complex tables. Demonstrate how to split them into simpler ones to make the information easier to understand".
   * Simplified idea to assess knowledge, first bullet --  "what type of information data cells should contain" -> "what a data cell contains"
