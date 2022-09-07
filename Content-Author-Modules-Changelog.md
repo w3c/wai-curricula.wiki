@@ -91,11 +91,14 @@
 * Topic: Labels
   * Intro, second paragraph -- To avoid potential inconsistencies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible labels. When the latter occurs, different team members, including content authors, designers, and developers, need to collaborate to specify the text and appearance of the label as well as to associate the label with its corresponding control".
   * Teaching ideas, first bullet -- Added bit for authors to avoid the use of placeholder text and to have labels persistently visible on the page. Explain that several groups of users require labels that are persistently visible on the page. Content authors should avoid the use of placeholder text that disappears when the user gets to the form field or control. Show how successful form interaction becomes difficult or impossible when labels are not accessible".
+  * Teaching ideas, second bullet -- Reinforced collaboration between different team members: "Emphasize that providing accessible labels requires collaboration between different team members, including designers, developers, and content authors".
   * Teaching ideas, third bullet -- Streamlined for clarity.
 * Topic: Instructions
   * Intro, first paragraph -- changed "orientation" to "information"
   * Intro, second paragraph -- To avoid potential inconsistencies when specifying different roles responsibilities, changed to: "Authoring tools may or may not produce accessible instructions. When the latter occurs, different team members, including content authors, designers, and developers, need to collaborate to specify the text and appearance of the instructions as well as to implement the instructions".
   * Learning outcomes, fourth bullet --  changed "orientation" to "information".
+  * Teaching ideas, first bullet -- Reinforced collaboration between different team members: "Emphasize that providing accessible instructions requires collaboration between different team members, including designers, developers, and content authors".
+  * Teaching ideas, first bullet -- Reinforces collaboration between different team members: "Emphasize that providing accessible instructions requires collaboration between different team members, including designers, developers, and content authors".
   * Teaching ideas, fourth bullet --  "as well as" -> "or"; "security and purpose" -> "security or purpose"
   * Teaching ideas, fifth bullet --  deleted "about" before "the total number of steps"
   * Ideas to assess knowledge, first bullet --  "for" -> "of"
