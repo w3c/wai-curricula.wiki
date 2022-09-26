@@ -1,4 +1,59 @@
-# Content Author Modules
+# 26 September
+
+## Module 1: Clear Content
+
+* Topic: Easy to Understand Language
+  * Teaching Ideas, third bullet -- Shortened last sentences for conciseness.
+  * Teaching ideas, last bullet -- Remove "for multilingual content" for conciseness.
+
+## Module 2: Structure
+
+* Topic: Headings
+  * Learning Outcomes, first bullet -- Changed "enables" to "enable".
+  * Learning outcomes, fourth bullet -- Changed to "describe the characteristics of accessible headings, including text, visual appearance, and markup" for conciseness.
+  * Teaching Ideas for topic, fourth bullet -- Changed "what" to "how".
+* Topic: Paragraphs and Lists
+  * Learning outcomes for topic, second bullet -- removed "the" in "the item numbering".
+* Topic: Orientation and Navigation
+  * Intro, second paragraph -- Changed to "Authoring tools may not produce accessible navigation and orientation methods. When this occurs, different team members, including content authors, designers, and developers, need to collaborate to make navigation and orientation methods accessible" For clarity.
+  * Teaching Ideas, third bullet -- Changed "are finished" to "have finished".
+
+## Module 3: Forms
+
+* Topic Labels
+  * Intro, second paragraph: Changed to "Authoring tools may not produce accessible labels. When this occurs, different team members, including content authors, designers, and developers, need to collaborate to make labels accessible", for clarity.
+* Topic: Instructions
+  * Intro, second paragraph -- Changed to "Authoring tools may not produce accessible instructions. When this occurs, different team members, including content authors, designers, and developers, need to collaborate to make instructions accessible" ,for clarity.
+  * Learning outcomes for module, second bullet -- Changed "the form purpose" to "the purpose of the form"
+  * Teaching ideas, second bullet -- Changed "general timing instructions for the form" to "general timing advice on how long it takes to complete the form" for clarity.
+  * Teaching ideas, fourth bullet -- Added "starts" at the end of the sentence to clarify meaning.
+* Topic: Error Messsages
+  * Intro, second paragraph -- Changed to "Authoring tools may not produce accessible error messages. When this occurs, different team members, including content authors, designers, and developers, need to collaborate to make error messages accessible", for clarity
+
+## Module 4: Images
+
+* Corrected typos
+* Topic: Informative Images
+  * Intro, first paragraph -- Changed to "Informative images convey information visually. Examples include icons, photos, graphs, and illustrations", to better illustrate the examples of informative images.
+* Topic: Functional Images
+  * Teaching ideas, fourth bullet -- Changed "icons meaning" to "meaning of icons" for clarity.
+* Topic: Functional Images
+  * Learning outcomes for topic, third bullet -- Added "people" after "help" to be more specific.
+
+## Module 5: Data Tables
+
+* Corrected typos.
+* Topic Data Cells
+  * teaching ideas, first bullet -- Changed to "some screen readers announce the header cell before the data cell, others announce the header cell after the data cell" for clarity.
+* Topic: Table Summaries and Descriptions
+  * Teaching Ideas, first bullet -- Changed "assistive technologies" to "screen readers" for consistency with previous topics.
+
+## Module 6: Multimedia
+
+* Corrected typos.
+* Uncapitalized "deaf" as it is not used to address the community.
+
+# Thorough Review
 
 ## Overall Changes
 
